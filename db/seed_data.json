@@ -12,7 +12,7 @@
         },
         {
             "id": "WC003",
-            "correo_usuario": "gustavolopez.5613@gmail.com ",
+            "correo_usuario": "gustavolopez.5613@gmail.com",
             "correo_enviado_hoy": 0
         },
         {
@@ -42,7 +42,7 @@
         },
         {
             "id": "WC009",
-            "correo_usuario": "gustavolopez.5613@gmail.com ",
+            "correo_usuario": "gustavolopez.5613@gmail.com",
             "correo_enviado_hoy": 0
         },
         {
@@ -72,7 +72,7 @@
         },
         {
             "id": "WC015",
-            "correo_usuario": "gustavolopez.5613@gmail.com ",
+            "correo_usuario": "gustavolopez.5613@gmail.com",
             "correo_enviado_hoy": 0
         },
         {
@@ -104,1603 +104,1603 @@
     "mediciones": [
         {
             "watercheck_id": "WC001",
-            "fecha": "2026-04-25",
-            "hora": "17:15:00",
-            "tds": 332.71,
-            "turbidez": 7.0,
-            "ph": 8.44
+            "fecha": "2026-05-01",
+            "hora": "23:38:34",
+            "tds": 2345.2,
+            "turbidez": 44.7,
+            "ph": 7.75
         },
         {
             "watercheck_id": "WC002",
-            "fecha": "2026-04-25",
-            "hora": "17:16:00",
-            "tds": 557.42,
-            "turbidez": 5.08,
-            "ph": 7.42
+            "fecha": "2026-05-01",
+            "hora": "23:39:34",
+            "tds": 1187.04,
+            "turbidez": 9.77,
+            "ph": 7.18
         },
         {
             "watercheck_id": "WC003",
-            "fecha": "2026-04-25",
-            "hora": "17:17:00",
-            "tds": 21.37,
-            "turbidez": 1.26,
-            "ph": 7.16
+            "fecha": "2026-05-01",
+            "hora": "23:40:34",
+            "tds": 183.12,
+            "turbidez": 0.73,
+            "ph": 7.3
         },
         {
             "watercheck_id": "WC004",
-            "fecha": "2026-04-25",
-            "hora": "17:18:00",
-            "tds": 310.52,
-            "turbidez": 3.19,
-            "ph": 8.43
+            "fecha": "2026-05-01",
+            "hora": "23:41:34",
+            "tds": 53.99,
+            "turbidez": 3.11,
+            "ph": 6.97
         },
         {
             "watercheck_id": "WC005",
-            "fecha": "2026-04-25",
-            "hora": "17:19:00",
-            "tds": 39.97,
-            "turbidez": 2.98,
-            "ph": 6.99
+            "fecha": "2026-05-01",
+            "hora": "23:42:34",
+            "tds": 745.34,
+            "turbidez": 0.32,
+            "ph": 7.51
         },
         {
             "watercheck_id": "WC006",
-            "fecha": "2026-04-25",
-            "hora": "17:20:00",
-            "tds": 1593.51,
-            "turbidez": 0.2,
-            "ph": 8.28
+            "fecha": "2026-05-01",
+            "hora": "23:43:34",
+            "tds": 778.14,
+            "turbidez": 6.77,
+            "ph": 8.17
         },
         {
             "watercheck_id": "WC007",
-            "fecha": "2026-04-25",
-            "hora": "17:21:00",
-            "tds": 868.37,
-            "turbidez": 0.61,
-            "ph": 7.95
+            "fecha": "2026-05-01",
+            "hora": "23:44:34",
+            "tds": 65.07,
+            "turbidez": 3.95,
+            "ph": 7.7
         },
         {
             "watercheck_id": "WC008",
-            "fecha": "2026-04-25",
-            "hora": "17:22:00",
-            "tds": 131.84,
-            "turbidez": 12.3,
-            "ph": 7.15
-        },
-        {
-            "watercheck_id": "WC009",
-            "fecha": "2026-04-25",
-            "hora": "17:23:00",
-            "tds": 474.52,
-            "turbidez": 2.32,
-            "ph": 6.82
-        },
-        {
-            "watercheck_id": "WC010",
-            "fecha": "2026-04-25",
-            "hora": "17:24:00",
-            "tds": 826.78,
-            "turbidez": 5.82,
-            "ph": 7.65
-        },
-        {
-            "watercheck_id": "WC011",
-            "fecha": "2026-04-25",
-            "hora": "17:25:00",
-            "tds": 1174.61,
-            "turbidez": 7.04,
-            "ph": 6.35
-        },
-        {
-            "watercheck_id": "WC012",
-            "fecha": "2026-04-25",
-            "hora": "17:26:00",
-            "tds": 1513.62,
-            "turbidez": 9.69,
-            "ph": 6.48
-        },
-        {
-            "watercheck_id": "WC013",
-            "fecha": "2026-04-25",
-            "hora": "17:27:00",
-            "tds": 1122.49,
-            "turbidez": 13.9,
-            "ph": 6.6
-        },
-        {
-            "watercheck_id": "WC014",
-            "fecha": "2026-04-25",
-            "hora": "17:28:00",
-            "tds": 68.12,
+            "fecha": "2026-05-01",
+            "hora": "23:45:34",
+            "tds": 98.76,
             "turbidez": 0.43,
-            "ph": 6.09
-        },
-        {
-            "watercheck_id": "WC015",
-            "fecha": "2026-04-25",
-            "hora": "17:29:00",
-            "tds": 371.73,
-            "turbidez": 5.45,
-            "ph": 6.95
-        },
-        {
-            "watercheck_id": "WC016",
-            "fecha": "2026-04-25",
-            "hora": "17:30:00",
-            "tds": 1778.66,
-            "turbidez": 4.9,
-            "ph": 7.19
-        },
-        {
-            "watercheck_id": "WC017",
-            "fecha": "2026-04-25",
-            "hora": "17:31:00",
-            "tds": 1057.56,
-            "turbidez": 10.23,
-            "ph": 6.78
-        },
-        {
-            "watercheck_id": "WC018",
-            "fecha": "2026-04-25",
-            "hora": "17:32:00",
-            "tds": 790.7,
-            "turbidez": 0.38,
-            "ph": 6.39
-        },
-        {
-            "watercheck_id": "WC019",
-            "fecha": "2026-04-25",
-            "hora": "17:33:00",
-            "tds": 1589.99,
-            "turbidez": 12.43,
-            "ph": 6.81
-        },
-        {
-            "watercheck_id": "WC020",
-            "fecha": "2026-04-25",
-            "hora": "17:34:00",
-            "tds": 439.35,
-            "turbidez": 2.13,
-            "ph": 6.0
-        },
-        {
-            "watercheck_id": "WC001",
-            "fecha": "2026-04-25",
-            "hora": "17:35:00",
-            "tds": 1134.18,
-            "turbidez": 8.91,
-            "ph": 6.42
-        },
-        {
-            "watercheck_id": "WC002",
-            "fecha": "2026-04-25",
-            "hora": "17:36:00",
-            "tds": 1785.89,
-            "turbidez": 7.87,
-            "ph": 8.15
-        },
-        {
-            "watercheck_id": "WC003",
-            "fecha": "2026-04-25",
-            "hora": "17:37:00",
-            "tds": 627.55,
-            "turbidez": 6.86,
-            "ph": 6.4
-        },
-        {
-            "watercheck_id": "WC004",
-            "fecha": "2026-04-25",
-            "hora": "17:38:00",
-            "tds": 1184.04,
-            "turbidez": 12.75,
-            "ph": 7.29
-        },
-        {
-            "watercheck_id": "WC005",
-            "fecha": "2026-04-25",
-            "hora": "17:39:00",
-            "tds": 805.58,
-            "turbidez": 11.89,
-            "ph": 7.88
-        },
-        {
-            "watercheck_id": "WC006",
-            "fecha": "2026-04-25",
-            "hora": "17:40:00",
-            "tds": 213.35,
-            "turbidez": 7.78,
-            "ph": 7.37
-        },
-        {
-            "watercheck_id": "WC007",
-            "fecha": "2026-04-25",
-            "hora": "17:41:00",
-            "tds": 413.88,
-            "turbidez": 12.7,
-            "ph": 8.48
-        },
-        {
-            "watercheck_id": "WC008",
-            "fecha": "2026-04-25",
-            "hora": "17:42:00",
-            "tds": 972.07,
-            "turbidez": 6.34,
-            "ph": 7.89
+            "ph": 7.01
         },
         {
             "watercheck_id": "WC009",
-            "fecha": "2026-04-25",
-            "hora": "17:43:00",
-            "tds": 552.79,
-            "turbidez": 10.67,
-            "ph": 8.04
+            "fecha": "2026-05-01",
+            "hora": "23:46:34",
+            "tds": 113.96,
+            "turbidez": 0.57,
+            "ph": 7.39
         },
         {
             "watercheck_id": "WC010",
-            "fecha": "2026-04-25",
-            "hora": "17:44:00",
-            "tds": 1593.52,
-            "turbidez": 10.35,
-            "ph": 7.33
+            "fecha": "2026-05-01",
+            "hora": "23:47:34",
+            "tds": 275.54,
+            "turbidez": 0.61,
+            "ph": 6.73
         },
         {
             "watercheck_id": "WC011",
-            "fecha": "2026-04-25",
-            "hora": "17:45:00",
-            "tds": 121.41,
-            "turbidez": 8.32,
-            "ph": 6.0
+            "fecha": "2026-05-01",
+            "hora": "23:48:34",
+            "tds": 176.73,
+            "turbidez": 26.14,
+            "ph": 7.24
         },
         {
             "watercheck_id": "WC012",
-            "fecha": "2026-04-25",
-            "hora": "17:46:00",
-            "tds": 383.15,
-            "turbidez": 11.21,
-            "ph": 7.36
+            "fecha": "2026-05-01",
+            "hora": "23:49:34",
+            "tds": 417.1,
+            "turbidez": 4.35,
+            "ph": 7.93
         },
         {
             "watercheck_id": "WC013",
-            "fecha": "2026-04-25",
-            "hora": "17:47:00",
-            "tds": 446.92,
-            "turbidez": 1.15,
-            "ph": 7.44
+            "fecha": "2026-05-01",
+            "hora": "23:50:34",
+            "tds": 118.94,
+            "turbidez": 7.54,
+            "ph": 7.54
         },
         {
             "watercheck_id": "WC014",
-            "fecha": "2026-04-25",
-            "hora": "17:48:00",
-            "tds": 687.38,
-            "turbidez": 13.32,
-            "ph": 6.89
+            "fecha": "2026-05-01",
+            "hora": "23:51:34",
+            "tds": 367.69,
+            "turbidez": 16.9,
+            "ph": 7.34
         },
         {
             "watercheck_id": "WC015",
-            "fecha": "2026-04-25",
-            "hora": "17:49:00",
-            "tds": 1525.05,
-            "turbidez": 7.06,
-            "ph": 8.15
+            "fecha": "2026-05-01",
+            "hora": "23:52:34",
+            "tds": 964.25,
+            "turbidez": 13.3,
+            "ph": 7.1
         },
         {
             "watercheck_id": "WC016",
-            "fecha": "2026-04-25",
-            "hora": "17:50:00",
-            "tds": 68.91,
-            "turbidez": 4.07,
-            "ph": 6.12
+            "fecha": "2026-05-01",
+            "hora": "23:53:34",
+            "tds": 713.62,
+            "turbidez": 8.21,
+            "ph": 7.51
         },
         {
             "watercheck_id": "WC017",
-            "fecha": "2026-04-25",
-            "hora": "17:51:00",
-            "tds": 78.03,
-            "turbidez": 13.21,
-            "ph": 7.96
+            "fecha": "2026-05-01",
+            "hora": "23:54:34",
+            "tds": 1952.59,
+            "turbidez": 1.9,
+            "ph": 7.83
         },
         {
             "watercheck_id": "WC018",
-            "fecha": "2026-04-25",
-            "hora": "17:52:00",
-            "tds": 849.34,
-            "turbidez": 8.47,
+            "fecha": "2026-05-01",
+            "hora": "23:55:34",
+            "tds": 562.54,
+            "turbidez": 0.07,
             "ph": 8.13
         },
         {
             "watercheck_id": "WC019",
-            "fecha": "2026-04-25",
-            "hora": "17:53:00",
-            "tds": 1640.97,
-            "turbidez": 10.21,
-            "ph": 7.78
-        },
-        {
-            "watercheck_id": "WC020",
-            "fecha": "2026-04-25",
-            "hora": "17:54:00",
-            "tds": 703.56,
-            "turbidez": 7.58,
-            "ph": 8.47
-        },
-        {
-            "watercheck_id": "WC001",
-            "fecha": "2026-04-25",
-            "hora": "17:55:00",
-            "tds": 1095.55,
-            "turbidez": 3.26,
-            "ph": 8.39
-        },
-        {
-            "watercheck_id": "WC002",
-            "fecha": "2026-04-25",
-            "hora": "17:56:00",
-            "tds": 538.56,
-            "turbidez": 5.02,
-            "ph": 8.39
-        },
-        {
-            "watercheck_id": "WC003",
-            "fecha": "2026-04-25",
-            "hora": "17:57:00",
-            "tds": 1327.69,
-            "turbidez": 6.43,
-            "ph": 7.77
-        },
-        {
-            "watercheck_id": "WC004",
-            "fecha": "2026-04-25",
-            "hora": "17:58:00",
-            "tds": 93.93,
-            "turbidez": 8.25,
-            "ph": 6.92
-        },
-        {
-            "watercheck_id": "WC005",
-            "fecha": "2026-04-25",
-            "hora": "17:59:00",
-            "tds": 1091.93,
-            "turbidez": 7.51,
-            "ph": 6.53
-        },
-        {
-            "watercheck_id": "WC006",
-            "fecha": "2026-04-25",
-            "hora": "18:00:00",
-            "tds": 1121.44,
-            "turbidez": 8.69,
-            "ph": 7.45
-        },
-        {
-            "watercheck_id": "WC007",
-            "fecha": "2026-04-25",
-            "hora": "18:01:00",
-            "tds": 432.1,
-            "turbidez": 4.82,
-            "ph": 6.08
-        },
-        {
-            "watercheck_id": "WC008",
-            "fecha": "2026-04-25",
-            "hora": "18:02:00",
-            "tds": 973.85,
-            "turbidez": 13.74,
-            "ph": 8.05
-        },
-        {
-            "watercheck_id": "WC009",
-            "fecha": "2026-04-25",
-            "hora": "18:03:00",
-            "tds": 409.71,
-            "turbidez": 8.02,
-            "ph": 7.87
-        },
-        {
-            "watercheck_id": "WC010",
-            "fecha": "2026-04-25",
-            "hora": "18:04:00",
-            "tds": 958.91,
-            "turbidez": 8.24,
-            "ph": 6.41
-        },
-        {
-            "watercheck_id": "WC011",
-            "fecha": "2026-04-25",
-            "hora": "18:05:00",
-            "tds": 539.23,
-            "turbidez": 6.82,
-            "ph": 6.05
-        },
-        {
-            "watercheck_id": "WC012",
-            "fecha": "2026-04-25",
-            "hora": "18:06:00",
-            "tds": 865.99,
-            "turbidez": 11.96,
-            "ph": 6.5
-        },
-        {
-            "watercheck_id": "WC013",
-            "fecha": "2026-04-25",
-            "hora": "18:07:00",
-            "tds": 16.24,
-            "turbidez": 8.25,
-            "ph": 7.67
-        },
-        {
-            "watercheck_id": "WC014",
-            "fecha": "2026-04-25",
-            "hora": "18:08:00",
-            "tds": 660.2,
-            "turbidez": 11.04,
-            "ph": 8.38
-        },
-        {
-            "watercheck_id": "WC015",
-            "fecha": "2026-04-25",
-            "hora": "18:09:00",
-            "tds": 1148.16,
-            "turbidez": 14.06,
-            "ph": 7.47
-        },
-        {
-            "watercheck_id": "WC016",
-            "fecha": "2026-04-25",
-            "hora": "18:10:00",
-            "tds": 808.87,
-            "turbidez": 1.79,
-            "ph": 8.01
-        },
-        {
-            "watercheck_id": "WC017",
-            "fecha": "2026-04-25",
-            "hora": "18:11:00",
-            "tds": 218.97,
-            "turbidez": 14.62,
-            "ph": 8.44
-        },
-        {
-            "watercheck_id": "WC018",
-            "fecha": "2026-04-25",
-            "hora": "18:12:00",
-            "tds": 769.71,
-            "turbidez": 4.4,
-            "ph": 7.7
-        },
-        {
-            "watercheck_id": "WC019",
-            "fecha": "2026-04-25",
-            "hora": "18:13:00",
-            "tds": 105.98,
-            "turbidez": 4.07,
-            "ph": 7.11
-        },
-        {
-            "watercheck_id": "WC020",
-            "fecha": "2026-04-25",
-            "hora": "18:14:00",
-            "tds": 1618.8,
-            "turbidez": 3.41,
-            "ph": 7.82
-        },
-        {
-            "watercheck_id": "WC001",
-            "fecha": "2026-04-25",
-            "hora": "18:15:00",
-            "tds": 221.67,
-            "turbidez": 13.92,
-            "ph": 8.35
-        },
-        {
-            "watercheck_id": "WC002",
-            "fecha": "2026-04-25",
-            "hora": "18:16:00",
-            "tds": 628.53,
-            "turbidez": 11.32,
-            "ph": 7.33
-        },
-        {
-            "watercheck_id": "WC003",
-            "fecha": "2026-04-25",
-            "hora": "18:17:00",
-            "tds": 122.17,
-            "turbidez": 4.78,
-            "ph": 8.48
-        },
-        {
-            "watercheck_id": "WC004",
-            "fecha": "2026-04-25",
-            "hora": "18:18:00",
-            "tds": 237.0,
-            "turbidez": 5.29,
-            "ph": 7.72
-        },
-        {
-            "watercheck_id": "WC005",
-            "fecha": "2026-04-25",
-            "hora": "18:19:00",
-            "tds": 1442.41,
-            "turbidez": 7.84,
-            "ph": 7.3
-        },
-        {
-            "watercheck_id": "WC006",
-            "fecha": "2026-04-25",
-            "hora": "18:20:00",
-            "tds": 995.32,
-            "turbidez": 9.26,
-            "ph": 8.15
-        },
-        {
-            "watercheck_id": "WC007",
-            "fecha": "2026-04-25",
-            "hora": "18:21:00",
-            "tds": 458.16,
-            "turbidez": 0.86,
-            "ph": 7.51
-        },
-        {
-            "watercheck_id": "WC008",
-            "fecha": "2026-04-25",
-            "hora": "18:22:00",
-            "tds": 539.01,
-            "turbidez": 13.45,
-            "ph": 6.2
-        },
-        {
-            "watercheck_id": "WC009",
-            "fecha": "2026-04-25",
-            "hora": "18:23:00",
-            "tds": 1621.16,
-            "turbidez": 5.95,
-            "ph": 7.96
-        },
-        {
-            "watercheck_id": "WC010",
-            "fecha": "2026-04-25",
-            "hora": "18:24:00",
-            "tds": 835.04,
-            "turbidez": 0.24,
-            "ph": 7.81
-        },
-        {
-            "watercheck_id": "WC011",
-            "fecha": "2026-04-25",
-            "hora": "18:25:00",
-            "tds": 291.86,
-            "turbidez": 2.82,
-            "ph": 7.71
-        },
-        {
-            "watercheck_id": "WC012",
-            "fecha": "2026-04-25",
-            "hora": "18:26:00",
-            "tds": 176.92,
-            "turbidez": 2.96,
-            "ph": 8.32
-        },
-        {
-            "watercheck_id": "WC013",
-            "fecha": "2026-04-25",
-            "hora": "18:27:00",
-            "tds": 146.38,
-            "turbidez": 10.65,
-            "ph": 8.02
-        },
-        {
-            "watercheck_id": "WC014",
-            "fecha": "2026-04-25",
-            "hora": "18:28:00",
-            "tds": 708.93,
-            "turbidez": 4.81,
-            "ph": 7.69
-        },
-        {
-            "watercheck_id": "WC015",
-            "fecha": "2026-04-25",
-            "hora": "18:29:00",
-            "tds": 369.66,
-            "turbidez": 5.04,
-            "ph": 8.49
-        },
-        {
-            "watercheck_id": "WC016",
-            "fecha": "2026-04-25",
-            "hora": "18:30:00",
-            "tds": 1049.54,
-            "turbidez": 0.56,
-            "ph": 7.46
-        },
-        {
-            "watercheck_id": "WC017",
-            "fecha": "2026-04-25",
-            "hora": "18:31:00",
-            "tds": 1038.69,
-            "turbidez": 1.84,
-            "ph": 6.47
-        },
-        {
-            "watercheck_id": "WC018",
-            "fecha": "2026-04-25",
-            "hora": "18:32:00",
-            "tds": 325.96,
-            "turbidez": 4.99,
-            "ph": 6.29
-        },
-        {
-            "watercheck_id": "WC019",
-            "fecha": "2026-04-25",
-            "hora": "18:33:00",
-            "tds": 131.67,
-            "turbidez": 10.83,
-            "ph": 7.36
-        },
-        {
-            "watercheck_id": "WC020",
-            "fecha": "2026-04-25",
-            "hora": "18:34:00",
-            "tds": 390.22,
-            "turbidez": 1.96,
-            "ph": 6.2
-        },
-        {
-            "watercheck_id": "WC001",
-            "fecha": "2026-04-25",
-            "hora": "18:35:00",
-            "tds": 789.16,
-            "turbidez": 13.38,
-            "ph": 7.67
-        },
-        {
-            "watercheck_id": "WC002",
-            "fecha": "2026-04-25",
-            "hora": "18:36:00",
-            "tds": 298.91,
-            "turbidez": 0.71,
-            "ph": 6.3
-        },
-        {
-            "watercheck_id": "WC003",
-            "fecha": "2026-04-25",
-            "hora": "18:37:00",
-            "tds": 1000.48,
-            "turbidez": 7.36,
-            "ph": 8.07
-        },
-        {
-            "watercheck_id": "WC004",
-            "fecha": "2026-04-25",
-            "hora": "18:38:00",
-            "tds": 189.22,
-            "turbidez": 2.48,
-            "ph": 7.59
-        },
-        {
-            "watercheck_id": "WC005",
-            "fecha": "2026-04-25",
-            "hora": "18:39:00",
-            "tds": 1412.07,
-            "turbidez": 14.92,
-            "ph": 8.29
-        },
-        {
-            "watercheck_id": "WC006",
-            "fecha": "2026-04-25",
-            "hora": "18:40:00",
-            "tds": 862.94,
-            "turbidez": 13.54,
-            "ph": 7.17
-        },
-        {
-            "watercheck_id": "WC007",
-            "fecha": "2026-04-25",
-            "hora": "18:41:00",
-            "tds": 711.93,
-            "turbidez": 1.55,
-            "ph": 7.33
-        },
-        {
-            "watercheck_id": "WC008",
-            "fecha": "2026-04-25",
-            "hora": "18:42:00",
-            "tds": 1051.75,
-            "turbidez": 2.22,
-            "ph": 8.39
-        },
-        {
-            "watercheck_id": "WC009",
-            "fecha": "2026-04-25",
-            "hora": "18:43:00",
-            "tds": 652.69,
-            "turbidez": 4.38,
-            "ph": 7.0
-        },
-        {
-            "watercheck_id": "WC010",
-            "fecha": "2026-04-25",
-            "hora": "18:44:00",
-            "tds": 65.92,
-            "turbidez": 14.6,
-            "ph": 6.19
-        },
-        {
-            "watercheck_id": "WC011",
-            "fecha": "2026-04-25",
-            "hora": "18:45:00",
-            "tds": 1320.6,
-            "turbidez": 1.53,
-            "ph": 6.57
-        },
-        {
-            "watercheck_id": "WC012",
-            "fecha": "2026-04-25",
-            "hora": "18:46:00",
-            "tds": 166.95,
-            "turbidez": 3.43,
-            "ph": 8.44
-        },
-        {
-            "watercheck_id": "WC013",
-            "fecha": "2026-04-25",
-            "hora": "18:47:00",
-            "tds": 931.38,
-            "turbidez": 2.71,
-            "ph": 7.95
-        },
-        {
-            "watercheck_id": "WC014",
-            "fecha": "2026-04-25",
-            "hora": "18:48:00",
-            "tds": 1508.36,
-            "turbidez": 14.28,
-            "ph": 7.49
-        },
-        {
-            "watercheck_id": "WC015",
-            "fecha": "2026-04-25",
-            "hora": "18:49:00",
-            "tds": 245.22,
-            "turbidez": 2.21,
-            "ph": 8.09
-        },
-        {
-            "watercheck_id": "WC016",
-            "fecha": "2026-04-25",
-            "hora": "18:50:00",
-            "tds": 155.28,
-            "turbidez": 8.9,
-            "ph": 6.47
-        },
-        {
-            "watercheck_id": "WC017",
-            "fecha": "2026-04-25",
-            "hora": "18:51:00",
-            "tds": 1764.25,
-            "turbidez": 1.45,
-            "ph": 8.44
-        },
-        {
-            "watercheck_id": "WC018",
-            "fecha": "2026-04-25",
-            "hora": "18:52:00",
-            "tds": 154.32,
-            "turbidez": 1.25,
-            "ph": 7.27
-        },
-        {
-            "watercheck_id": "WC019",
-            "fecha": "2026-04-25",
-            "hora": "18:53:00",
-            "tds": 470.93,
-            "turbidez": 4.03,
-            "ph": 7.33
-        },
-        {
-            "watercheck_id": "WC020",
-            "fecha": "2026-04-25",
-            "hora": "18:54:00",
-            "tds": 229.87,
-            "turbidez": 7.82,
-            "ph": 8.46
-        },
-        {
-            "watercheck_id": "WC001",
-            "fecha": "2026-04-25",
-            "hora": "18:55:00",
-            "tds": 994.46,
-            "turbidez": 2.46,
-            "ph": 7.14
-        },
-        {
-            "watercheck_id": "WC002",
-            "fecha": "2026-04-25",
-            "hora": "18:56:00",
-            "tds": 403.98,
-            "turbidez": 3.94,
-            "ph": 7.82
-        },
-        {
-            "watercheck_id": "WC003",
-            "fecha": "2026-04-25",
-            "hora": "18:57:00",
-            "tds": 607.95,
-            "turbidez": 5.03,
-            "ph": 6.94
-        },
-        {
-            "watercheck_id": "WC004",
-            "fecha": "2026-04-25",
-            "hora": "18:58:00",
-            "tds": 1174.78,
-            "turbidez": 7.51,
-            "ph": 7.71
-        },
-        {
-            "watercheck_id": "WC005",
-            "fecha": "2026-04-25",
-            "hora": "18:59:00",
-            "tds": 413.96,
-            "turbidez": 9.44,
-            "ph": 7.25
-        },
-        {
-            "watercheck_id": "WC006",
-            "fecha": "2026-04-25",
-            "hora": "19:00:00",
-            "tds": 510.05,
-            "turbidez": 6.65,
-            "ph": 6.91
-        },
-        {
-            "watercheck_id": "WC007",
-            "fecha": "2026-04-25",
-            "hora": "19:01:00",
-            "tds": 136.69,
-            "turbidez": 0.6,
-            "ph": 7.82
-        },
-        {
-            "watercheck_id": "WC008",
-            "fecha": "2026-04-25",
-            "hora": "19:02:00",
-            "tds": 893.11,
-            "turbidez": 8.72,
-            "ph": 6.15
-        },
-        {
-            "watercheck_id": "WC009",
-            "fecha": "2026-04-25",
-            "hora": "19:03:00",
-            "tds": 885.01,
-            "turbidez": 2.13,
-            "ph": 6.58
-        },
-        {
-            "watercheck_id": "WC010",
-            "fecha": "2026-04-25",
-            "hora": "19:04:00",
-            "tds": 1027.51,
-            "turbidez": 11.15,
-            "ph": 7.56
-        },
-        {
-            "watercheck_id": "WC011",
-            "fecha": "2026-04-25",
-            "hora": "19:05:00",
-            "tds": 174.8,
-            "turbidez": 3.96,
-            "ph": 7.79
-        },
-        {
-            "watercheck_id": "WC012",
-            "fecha": "2026-04-25",
-            "hora": "19:06:00",
-            "tds": 229.95,
-            "turbidez": 9.65,
-            "ph": 6.76
-        },
-        {
-            "watercheck_id": "WC013",
-            "fecha": "2026-04-25",
-            "hora": "19:07:00",
-            "tds": 1401.93,
-            "turbidez": 0.76,
-            "ph": 6.46
-        },
-        {
-            "watercheck_id": "WC014",
-            "fecha": "2026-04-25",
-            "hora": "19:08:00",
-            "tds": 554.02,
-            "turbidez": 14.21,
-            "ph": 6.11
-        },
-        {
-            "watercheck_id": "WC015",
-            "fecha": "2026-04-25",
-            "hora": "19:09:00",
-            "tds": 1167.13,
-            "turbidez": 3.22,
-            "ph": 6.34
-        },
-        {
-            "watercheck_id": "WC016",
-            "fecha": "2026-04-25",
-            "hora": "19:10:00",
-            "tds": 648.22,
-            "turbidez": 8.59,
-            "ph": 7.92
-        },
-        {
-            "watercheck_id": "WC017",
-            "fecha": "2026-04-25",
-            "hora": "19:11:00",
-            "tds": 785.37,
-            "turbidez": 12.85,
-            "ph": 7.7
-        },
-        {
-            "watercheck_id": "WC018",
-            "fecha": "2026-04-25",
-            "hora": "19:12:00",
-            "tds": 1608.17,
-            "turbidez": 11.18,
-            "ph": 6.56
-        },
-        {
-            "watercheck_id": "WC019",
-            "fecha": "2026-04-25",
-            "hora": "19:13:00",
-            "tds": 1062.37,
-            "turbidez": 4.08,
-            "ph": 8.14
-        },
-        {
-            "watercheck_id": "WC020",
-            "fecha": "2026-04-25",
-            "hora": "19:14:00",
-            "tds": 946.73,
-            "turbidez": 8.12,
-            "ph": 6.97
-        },
-        {
-            "watercheck_id": "WC001",
-            "fecha": "2026-04-25",
-            "hora": "19:15:00",
-            "tds": 481.97,
-            "turbidez": 2.03,
-            "ph": 6.64
-        },
-        {
-            "watercheck_id": "WC002",
-            "fecha": "2026-04-25",
-            "hora": "19:16:00",
-            "tds": 160.69,
-            "turbidez": 6.0,
-            "ph": 6.06
-        },
-        {
-            "watercheck_id": "WC003",
-            "fecha": "2026-04-25",
-            "hora": "19:17:00",
-            "tds": 1100.19,
-            "turbidez": 0.91,
+            "fecha": "2026-05-01",
+            "hora": "23:56:34",
+            "tds": 55.82,
+            "turbidez": 2.12,
             "ph": 7.1
         },
         {
-            "watercheck_id": "WC004",
-            "fecha": "2026-04-25",
-            "hora": "19:18:00",
-            "tds": 1328.79,
-            "turbidez": 4.93,
-            "ph": 7.66
+            "watercheck_id": "WC020",
+            "fecha": "2026-05-01",
+            "hora": "23:57:34",
+            "tds": 859.33,
+            "turbidez": 11.37,
+            "ph": 7.51
         },
         {
-            "watercheck_id": "WC005",
-            "fecha": "2026-04-25",
-            "hora": "19:19:00",
-            "tds": 1494.87,
-            "turbidez": 0.39,
-            "ph": 6.81
-        },
-        {
-            "watercheck_id": "WC006",
-            "fecha": "2026-04-25",
-            "hora": "19:20:00",
-            "tds": 1609.38,
-            "turbidez": 11.93,
-            "ph": 8.45
-        },
-        {
-            "watercheck_id": "WC007",
-            "fecha": "2026-04-25",
-            "hora": "19:21:00",
-            "tds": 1136.8,
-            "turbidez": 10.37,
-            "ph": 7.83
-        },
-        {
-            "watercheck_id": "WC008",
-            "fecha": "2026-04-25",
-            "hora": "19:22:00",
-            "tds": 1461.25,
-            "turbidez": 11.51,
-            "ph": 6.04
-        },
-        {
-            "watercheck_id": "WC009",
-            "fecha": "2026-04-25",
-            "hora": "19:23:00",
-            "tds": 1029.71,
-            "turbidez": 8.05,
-            "ph": 6.31
-        },
-        {
-            "watercheck_id": "WC010",
-            "fecha": "2026-04-25",
-            "hora": "19:24:00",
-            "tds": 122.66,
-            "turbidez": 8.25,
-            "ph": 6.59
-        },
-        {
-            "watercheck_id": "WC011",
-            "fecha": "2026-04-25",
-            "hora": "19:25:00",
-            "tds": 169.35,
-            "turbidez": 6.57,
-            "ph": 7.67
-        },
-        {
-            "watercheck_id": "WC012",
-            "fecha": "2026-04-25",
-            "hora": "19:26:00",
-            "tds": 827.72,
-            "turbidez": 0.28,
-            "ph": 7.47
-        },
-        {
-            "watercheck_id": "WC013",
-            "fecha": "2026-04-25",
-            "hora": "19:27:00",
-            "tds": 97.86,
-            "turbidez": 7.47,
-            "ph": 7.79
-        },
-        {
-            "watercheck_id": "WC014",
-            "fecha": "2026-04-25",
-            "hora": "19:28:00",
-            "tds": 1577.82,
-            "turbidez": 10.5,
-            "ph": 7.96
-        },
-        {
-            "watercheck_id": "WC015",
-            "fecha": "2026-04-25",
-            "hora": "19:29:00",
-            "tds": 342.72,
-            "turbidez": 0.54,
-            "ph": 6.97
-        },
-        {
-            "watercheck_id": "WC016",
-            "fecha": "2026-04-25",
-            "hora": "19:30:00",
-            "tds": 1091.53,
-            "turbidez": 2.02,
+            "watercheck_id": "WC001",
+            "fecha": "2026-05-01",
+            "hora": "23:58:34",
+            "tds": 733.63,
+            "turbidez": 0.66,
             "ph": 7.5
         },
         {
-            "watercheck_id": "WC017",
-            "fecha": "2026-04-25",
-            "hora": "19:31:00",
-            "tds": 1798.21,
-            "turbidez": 1.27,
-            "ph": 7.56
-        },
-        {
-            "watercheck_id": "WC018",
-            "fecha": "2026-04-25",
-            "hora": "19:32:00",
-            "tds": 1606.32,
-            "turbidez": 12.02,
-            "ph": 7.04
-        },
-        {
-            "watercheck_id": "WC019",
-            "fecha": "2026-04-25",
-            "hora": "19:33:00",
-            "tds": 398.09,
-            "turbidez": 8.27,
-            "ph": 6.12
-        },
-        {
-            "watercheck_id": "WC020",
-            "fecha": "2026-04-25",
-            "hora": "19:34:00",
-            "tds": 1169.24,
-            "turbidez": 11.88,
-            "ph": 7.85
-        },
-        {
-            "watercheck_id": "WC001",
-            "fecha": "2026-04-25",
-            "hora": "19:35:00",
-            "tds": 855.8,
-            "turbidez": 14.34,
-            "ph": 6.21
-        },
-        {
             "watercheck_id": "WC002",
-            "fecha": "2026-04-25",
-            "hora": "19:36:00",
-            "tds": 1310.04,
-            "turbidez": 14.03,
-            "ph": 8.2
+            "fecha": "2026-05-01",
+            "hora": "23:59:34",
+            "tds": 255.03,
+            "turbidez": 0.4,
+            "ph": 7.55
         },
         {
             "watercheck_id": "WC003",
-            "fecha": "2026-04-25",
-            "hora": "19:37:00",
-            "tds": 1005.84,
-            "turbidez": 0.94,
-            "ph": 6.16
+            "fecha": "2026-05-02",
+            "hora": "00:00:34",
+            "tds": 196.46,
+            "turbidez": 0.78,
+            "ph": 6.87
         },
         {
             "watercheck_id": "WC004",
-            "fecha": "2026-04-25",
-            "hora": "19:38:00",
-            "tds": 1781.87,
-            "turbidez": 7.16,
-            "ph": 7.88
+            "fecha": "2026-05-02",
+            "hora": "00:01:34",
+            "tds": 377.66,
+            "turbidez": 3.72,
+            "ph": 7.41
         },
         {
             "watercheck_id": "WC005",
-            "fecha": "2026-04-25",
-            "hora": "19:39:00",
-            "tds": 11.9,
-            "turbidez": 11.84,
-            "ph": 7.71
+            "fecha": "2026-05-02",
+            "hora": "00:02:34",
+            "tds": 158.55,
+            "turbidez": 0.71,
+            "ph": 8.11
         },
         {
             "watercheck_id": "WC006",
-            "fecha": "2026-04-25",
-            "hora": "19:40:00",
-            "tds": 1067.48,
-            "turbidez": 7.79,
-            "ph": 7.72
+            "fecha": "2026-05-02",
+            "hora": "00:03:34",
+            "tds": 930.54,
+            "turbidez": 19.68,
+            "ph": 7.96
         },
         {
             "watercheck_id": "WC007",
-            "fecha": "2026-04-25",
-            "hora": "19:41:00",
-            "tds": 331.87,
-            "turbidez": 10.63,
-            "ph": 7.3
+            "fecha": "2026-05-02",
+            "hora": "00:04:34",
+            "tds": 1950.1,
+            "turbidez": 25.64,
+            "ph": 7.87
         },
         {
             "watercheck_id": "WC008",
-            "fecha": "2026-04-25",
-            "hora": "19:42:00",
-            "tds": 621.95,
-            "turbidez": 10.52,
-            "ph": 7.06
+            "fecha": "2026-05-02",
+            "hora": "00:05:34",
+            "tds": 211.83,
+            "turbidez": 0.69,
+            "ph": 7.62
         },
         {
             "watercheck_id": "WC009",
-            "fecha": "2026-04-25",
-            "hora": "19:43:00",
-            "tds": 887.3,
-            "turbidez": 4.71,
-            "ph": 7.94
-        },
-        {
-            "watercheck_id": "WC010",
-            "fecha": "2026-04-25",
-            "hora": "19:44:00",
-            "tds": 1140.59,
-            "turbidez": 12.1,
-            "ph": 7.49
-        },
-        {
-            "watercheck_id": "WC011",
-            "fecha": "2026-04-25",
-            "hora": "19:45:00",
-            "tds": 689.09,
-            "turbidez": 2.83,
-            "ph": 6.01
-        },
-        {
-            "watercheck_id": "WC012",
-            "fecha": "2026-04-25",
-            "hora": "19:46:00",
-            "tds": 457.56,
-            "turbidez": 10.91,
-            "ph": 6.25
-        },
-        {
-            "watercheck_id": "WC013",
-            "fecha": "2026-04-25",
-            "hora": "19:47:00",
-            "tds": 920.22,
-            "turbidez": 4.81,
-            "ph": 6.52
-        },
-        {
-            "watercheck_id": "WC014",
-            "fecha": "2026-04-25",
-            "hora": "19:48:00",
-            "tds": 332.14,
-            "turbidez": 5.11,
-            "ph": 6.42
-        },
-        {
-            "watercheck_id": "WC015",
-            "fecha": "2026-04-25",
-            "hora": "19:49:00",
-            "tds": 1408.76,
-            "turbidez": 4.58,
-            "ph": 6.39
-        },
-        {
-            "watercheck_id": "WC016",
-            "fecha": "2026-04-25",
-            "hora": "19:50:00",
-            "tds": 244.71,
-            "turbidez": 6.72,
-            "ph": 6.16
-        },
-        {
-            "watercheck_id": "WC017",
-            "fecha": "2026-04-25",
-            "hora": "19:51:00",
-            "tds": 850.3,
-            "turbidez": 11.21,
-            "ph": 7.22
-        },
-        {
-            "watercheck_id": "WC018",
-            "fecha": "2026-04-25",
-            "hora": "19:52:00",
-            "tds": 490.15,
-            "turbidez": 11.46,
-            "ph": 8.07
-        },
-        {
-            "watercheck_id": "WC019",
-            "fecha": "2026-04-25",
-            "hora": "19:53:00",
-            "tds": 1518.5,
-            "turbidez": 8.51,
-            "ph": 7.95
-        },
-        {
-            "watercheck_id": "WC020",
-            "fecha": "2026-04-25",
-            "hora": "19:54:00",
-            "tds": 645.33,
-            "turbidez": 2.31,
-            "ph": 6.19
-        },
-        {
-            "watercheck_id": "WC001",
-            "fecha": "2026-04-25",
-            "hora": "19:55:00",
-            "tds": 782.12,
-            "turbidez": 9.0,
-            "ph": 7.92
-        },
-        {
-            "watercheck_id": "WC002",
-            "fecha": "2026-04-25",
-            "hora": "19:56:00",
-            "tds": 130.16,
-            "turbidez": 0.46,
-            "ph": 6.12
-        },
-        {
-            "watercheck_id": "WC003",
-            "fecha": "2026-04-25",
-            "hora": "19:57:00",
-            "tds": 161.9,
-            "turbidez": 0.53,
+            "fecha": "2026-05-02",
+            "hora": "00:06:34",
+            "tds": 187.21,
+            "turbidez": 0.2,
             "ph": 7.33
         },
         {
-            "watercheck_id": "WC004",
-            "fecha": "2026-04-25",
-            "hora": "19:58:00",
-            "tds": 268.15,
-            "turbidez": 6.84,
-            "ph": 6.32
+            "watercheck_id": "WC010",
+            "fecha": "2026-05-02",
+            "hora": "00:07:34",
+            "tds": 432.98,
+            "turbidez": 5.66,
+            "ph": 7.42
         },
         {
-            "watercheck_id": "WC005",
-            "fecha": "2026-04-25",
-            "hora": "19:59:00",
-            "tds": 1297.08,
-            "turbidez": 11.81,
-            "ph": 7.76
+            "watercheck_id": "WC011",
+            "fecha": "2026-05-02",
+            "hora": "00:08:34",
+            "tds": 1166.93,
+            "turbidez": 0.67,
+            "ph": 7.75
         },
         {
-            "watercheck_id": "WC006",
-            "fecha": "2026-04-25",
-            "hora": "20:00:00",
-            "tds": 1476.78,
-            "turbidez": 13.55,
-            "ph": 7.79
+            "watercheck_id": "WC012",
+            "fecha": "2026-05-02",
+            "hora": "00:09:34",
+            "tds": 75.66,
+            "turbidez": 0.06,
+            "ph": 7.11
         },
         {
-            "watercheck_id": "WC007",
-            "fecha": "2026-04-25",
-            "hora": "20:01:00",
-            "tds": 824.62,
-            "turbidez": 14.67,
-            "ph": 7.71
+            "watercheck_id": "WC013",
+            "fecha": "2026-05-02",
+            "hora": "00:10:34",
+            "tds": 816.08,
+            "turbidez": 5.43,
+            "ph": 8.43
         },
         {
-            "watercheck_id": "WC008",
-            "fecha": "2026-04-25",
-            "hora": "20:02:00",
-            "tds": 1537.36,
-            "turbidez": 1.36,
+            "watercheck_id": "WC014",
+            "fecha": "2026-05-02",
+            "hora": "00:11:34",
+            "tds": 550.12,
+            "turbidez": 1.46,
             "ph": 7.45
         },
         {
-            "watercheck_id": "WC009",
-            "fecha": "2026-04-25",
-            "hora": "20:03:00",
-            "tds": 751.54,
-            "turbidez": 0.92,
-            "ph": 7.56
-        },
-        {
-            "watercheck_id": "WC010",
-            "fecha": "2026-04-25",
-            "hora": "20:04:00",
-            "tds": 1178.75,
-            "turbidez": 2.02,
-            "ph": 6.24
-        },
-        {
-            "watercheck_id": "WC011",
-            "fecha": "2026-04-25",
-            "hora": "20:05:00",
-            "tds": 910.65,
-            "turbidez": 13.81,
-            "ph": 7.66
-        },
-        {
-            "watercheck_id": "WC012",
-            "fecha": "2026-04-25",
-            "hora": "20:06:00",
-            "tds": 1549.77,
-            "turbidez": 4.23,
-            "ph": 8.4
-        },
-        {
-            "watercheck_id": "WC013",
-            "fecha": "2026-04-25",
-            "hora": "20:07:00",
-            "tds": 1218.75,
-            "turbidez": 8.4,
-            "ph": 6.02
-        },
-        {
-            "watercheck_id": "WC014",
-            "fecha": "2026-04-25",
-            "hora": "20:08:00",
-            "tds": 86.8,
-            "turbidez": 4.6,
-            "ph": 7.68
-        },
-        {
             "watercheck_id": "WC015",
-            "fecha": "2026-04-25",
-            "hora": "20:09:00",
-            "tds": 970.0,
-            "turbidez": 14.26,
-            "ph": 6.81
+            "fecha": "2026-05-02",
+            "hora": "00:12:34",
+            "tds": 73.07,
+            "turbidez": 2.83,
+            "ph": 7.91
         },
         {
             "watercheck_id": "WC016",
-            "fecha": "2026-04-25",
-            "hora": "20:10:00",
-            "tds": 400.56,
-            "turbidez": 14.63,
-            "ph": 8.35
+            "fecha": "2026-05-02",
+            "hora": "00:13:34",
+            "tds": 1309.42,
+            "turbidez": 33.98,
+            "ph": 7.6
         },
         {
             "watercheck_id": "WC017",
-            "fecha": "2026-04-25",
-            "hora": "20:11:00",
-            "tds": 139.33,
-            "turbidez": 9.29,
-            "ph": 7.33
+            "fecha": "2026-05-02",
+            "hora": "00:14:34",
+            "tds": 1092.54,
+            "turbidez": 13.25,
+            "ph": 8.15
         },
         {
             "watercheck_id": "WC018",
-            "fecha": "2026-04-25",
-            "hora": "20:12:00",
-            "tds": 1269.56,
-            "turbidez": 9.66,
-            "ph": 6.33
+            "fecha": "2026-05-02",
+            "hora": "00:15:34",
+            "tds": 490.62,
+            "turbidez": 2.75,
+            "ph": 7.45
         },
         {
             "watercheck_id": "WC019",
-            "fecha": "2026-04-25",
-            "hora": "20:13:00",
-            "tds": 866.45,
-            "turbidez": 0.55,
-            "ph": 8.38
+            "fecha": "2026-05-02",
+            "hora": "00:16:34",
+            "tds": 116.6,
+            "turbidez": 0.81,
+            "ph": 7.12
         },
         {
             "watercheck_id": "WC020",
-            "fecha": "2026-04-25",
-            "hora": "20:14:00",
-            "tds": 463.92,
-            "turbidez": 1.29,
-            "ph": 6.54
+            "fecha": "2026-05-02",
+            "hora": "00:17:34",
+            "tds": 290.34,
+            "turbidez": 1.59,
+            "ph": 6.9
         },
         {
             "watercheck_id": "WC001",
-            "fecha": "2026-04-25",
-            "hora": "20:15:00",
-            "tds": 168.83,
-            "turbidez": 13.09,
-            "ph": 8.14
+            "fecha": "2026-05-02",
+            "hora": "00:18:34",
+            "tds": 301.3,
+            "turbidez": 44.03,
+            "ph": 7.46
         },
         {
             "watercheck_id": "WC002",
-            "fecha": "2026-04-25",
-            "hora": "20:16:00",
-            "tds": 374.69,
-            "turbidez": 2.41,
-            "ph": 7.61
+            "fecha": "2026-05-02",
+            "hora": "00:19:34",
+            "tds": 418.51,
+            "turbidez": 3.88,
+            "ph": 6.82
         },
         {
             "watercheck_id": "WC003",
-            "fecha": "2026-04-25",
-            "hora": "20:17:00",
-            "tds": 708.0,
-            "turbidez": 7.13,
-            "ph": 6.2
+            "fecha": "2026-05-02",
+            "hora": "00:20:34",
+            "tds": 1159.91,
+            "turbidez": 11.82,
+            "ph": 8.15
         },
         {
             "watercheck_id": "WC004",
-            "fecha": "2026-04-25",
-            "hora": "20:18:00",
-            "tds": 1028.98,
-            "turbidez": 12.07,
-            "ph": 8.09
+            "fecha": "2026-05-02",
+            "hora": "00:21:34",
+            "tds": 1147.94,
+            "turbidez": 0.45,
+            "ph": 7.18
         },
         {
             "watercheck_id": "WC005",
-            "fecha": "2026-04-25",
-            "hora": "20:19:00",
-            "tds": 1368.74,
-            "turbidez": 1.9,
-            "ph": 7.97
+            "fecha": "2026-05-02",
+            "hora": "00:22:34",
+            "tds": 25.36,
+            "turbidez": 11.34,
+            "ph": 7.01
         },
         {
             "watercheck_id": "WC006",
-            "fecha": "2026-04-25",
-            "hora": "20:20:00",
-            "tds": 121.47,
-            "turbidez": 6.26,
-            "ph": 6.21
+            "fecha": "2026-05-02",
+            "hora": "00:23:34",
+            "tds": 1028.32,
+            "turbidez": 8.91,
+            "ph": 6.85
         },
         {
             "watercheck_id": "WC007",
-            "fecha": "2026-04-25",
-            "hora": "20:21:00",
-            "tds": 555.13,
-            "turbidez": 2.23,
-            "ph": 6.71
+            "fecha": "2026-05-02",
+            "hora": "00:24:34",
+            "tds": 1255.11,
+            "turbidez": 7.62,
+            "ph": 7.17
         },
         {
             "watercheck_id": "WC008",
-            "fecha": "2026-04-25",
-            "hora": "20:22:00",
-            "tds": 704.34,
-            "turbidez": 8.03,
-            "ph": 6.6
+            "fecha": "2026-05-02",
+            "hora": "00:25:34",
+            "tds": 313.66,
+            "turbidez": 2.54,
+            "ph": 8.17
         },
         {
             "watercheck_id": "WC009",
-            "fecha": "2026-04-25",
-            "hora": "20:23:00",
-            "tds": 1030.13,
-            "turbidez": 2.96,
-            "ph": 6.54
+            "fecha": "2026-05-02",
+            "hora": "00:26:34",
+            "tds": 694.62,
+            "turbidez": 4.45,
+            "ph": 6.76
         },
         {
             "watercheck_id": "WC010",
-            "fecha": "2026-04-25",
-            "hora": "20:24:00",
-            "tds": 1372.14,
-            "turbidez": 9.56,
-            "ph": 6.31
+            "fecha": "2026-05-02",
+            "hora": "00:27:34",
+            "tds": 43.86,
+            "turbidez": 0.49,
+            "ph": 7.06
         },
         {
             "watercheck_id": "WC011",
-            "fecha": "2026-04-25",
-            "hora": "20:25:00",
-            "tds": 88.95,
-            "turbidez": 12.45,
-            "ph": 7.95
+            "fecha": "2026-05-02",
+            "hora": "00:28:34",
+            "tds": 606.64,
+            "turbidez": 2.09,
+            "ph": 7.6
         },
         {
             "watercheck_id": "WC012",
-            "fecha": "2026-04-25",
-            "hora": "20:26:00",
-            "tds": 309.03,
-            "turbidez": 5.07,
-            "ph": 6.35
+            "fecha": "2026-05-02",
+            "hora": "00:29:34",
+            "tds": 192.54,
+            "turbidez": 3.56,
+            "ph": 7.09
         },
         {
             "watercheck_id": "WC013",
-            "fecha": "2026-04-25",
-            "hora": "20:27:00",
-            "tds": 764.01,
-            "turbidez": 14.81,
-            "ph": 6.33
+            "fecha": "2026-05-02",
+            "hora": "00:30:34",
+            "tds": 375.18,
+            "turbidez": 7.2,
+            "ph": 7.24
         },
         {
             "watercheck_id": "WC014",
-            "fecha": "2026-04-25",
-            "hora": "20:28:00",
-            "tds": 1173.28,
-            "turbidez": 11.88,
-            "ph": 7.2
+            "fecha": "2026-05-02",
+            "hora": "00:31:34",
+            "tds": 33.8,
+            "turbidez": 2.81,
+            "ph": 8.05
         },
         {
             "watercheck_id": "WC015",
-            "fecha": "2026-04-25",
-            "hora": "20:29:00",
-            "tds": 1321.01,
-            "turbidez": 3.72,
-            "ph": 8.1
+            "fecha": "2026-05-02",
+            "hora": "00:32:34",
+            "tds": 1886.52,
+            "turbidez": 4.85,
+            "ph": 7.83
         },
         {
             "watercheck_id": "WC016",
-            "fecha": "2026-04-25",
-            "hora": "20:30:00",
-            "tds": 160.53,
-            "turbidez": 7.72,
-            "ph": 7.22
+            "fecha": "2026-05-02",
+            "hora": "00:33:34",
+            "tds": 1190.84,
+            "turbidez": 10.85,
+            "ph": 7.04
         },
         {
             "watercheck_id": "WC017",
-            "fecha": "2026-04-25",
-            "hora": "20:31:00",
-            "tds": 314.47,
-            "turbidez": 6.7,
-            "ph": 6.56
+            "fecha": "2026-05-02",
+            "hora": "00:34:34",
+            "tds": 242.98,
+            "turbidez": 0.68,
+            "ph": 7.05
         },
         {
             "watercheck_id": "WC018",
-            "fecha": "2026-04-25",
-            "hora": "20:32:00",
-            "tds": 611.75,
-            "turbidez": 10.64,
-            "ph": 6.68
+            "fecha": "2026-05-02",
+            "hora": "00:35:34",
+            "tds": 53.48,
+            "turbidez": 7.71,
+            "ph": 7.85
         },
         {
             "watercheck_id": "WC019",
-            "fecha": "2026-04-25",
-            "hora": "20:33:00",
-            "tds": 919.46,
-            "turbidez": 0.78,
-            "ph": 8.4
+            "fecha": "2026-05-02",
+            "hora": "00:36:34",
+            "tds": 292.99,
+            "turbidez": 0.09,
+            "ph": 6.74
         },
         {
             "watercheck_id": "WC020",
-            "fecha": "2026-04-25",
-            "hora": "20:34:00",
-            "tds": 1594.34,
-            "turbidez": 1.88,
-            "ph": 6.2
+            "fecha": "2026-05-02",
+            "hora": "00:37:34",
+            "tds": 931.31,
+            "turbidez": 16.24,
+            "ph": 7.1
+        },
+        {
+            "watercheck_id": "WC001",
+            "fecha": "2026-05-02",
+            "hora": "00:38:34",
+            "tds": 669.68,
+            "turbidez": 6.5,
+            "ph": 7.25
+        },
+        {
+            "watercheck_id": "WC002",
+            "fecha": "2026-05-02",
+            "hora": "00:39:34",
+            "tds": 469.29,
+            "turbidez": 1.49,
+            "ph": 7.22
+        },
+        {
+            "watercheck_id": "WC003",
+            "fecha": "2026-05-02",
+            "hora": "00:40:34",
+            "tds": 1084.73,
+            "turbidez": 23.99,
+            "ph": 8.3
+        },
+        {
+            "watercheck_id": "WC004",
+            "fecha": "2026-05-02",
+            "hora": "00:41:34",
+            "tds": 440.13,
+            "turbidez": 2.45,
+            "ph": 7.54
+        },
+        {
+            "watercheck_id": "WC005",
+            "fecha": "2026-05-02",
+            "hora": "00:42:34",
+            "tds": 192.4,
+            "turbidez": 0.13,
+            "ph": 7.02
+        },
+        {
+            "watercheck_id": "WC006",
+            "fecha": "2026-05-02",
+            "hora": "00:43:34",
+            "tds": 390.28,
+            "turbidez": 3.31,
+            "ph": 7.5
+        },
+        {
+            "watercheck_id": "WC007",
+            "fecha": "2026-05-02",
+            "hora": "00:44:34",
+            "tds": 291.78,
+            "turbidez": 9.62,
+            "ph": 7.02
+        },
+        {
+            "watercheck_id": "WC008",
+            "fecha": "2026-05-02",
+            "hora": "00:45:34",
+            "tds": 1092.97,
+            "turbidez": 19.92,
+            "ph": 7.07
+        },
+        {
+            "watercheck_id": "WC009",
+            "fecha": "2026-05-02",
+            "hora": "00:46:34",
+            "tds": 201.59,
+            "turbidez": 18.27,
+            "ph": 6.92
+        },
+        {
+            "watercheck_id": "WC010",
+            "fecha": "2026-05-02",
+            "hora": "00:47:34",
+            "tds": 568.83,
+            "turbidez": 1.11,
+            "ph": 7.77
+        },
+        {
+            "watercheck_id": "WC011",
+            "fecha": "2026-05-02",
+            "hora": "00:48:34",
+            "tds": 419.65,
+            "turbidez": 5.26,
+            "ph": 7.45
+        },
+        {
+            "watercheck_id": "WC012",
+            "fecha": "2026-05-02",
+            "hora": "00:49:34",
+            "tds": 104.51,
+            "turbidez": 0.98,
+            "ph": 7.29
+        },
+        {
+            "watercheck_id": "WC013",
+            "fecha": "2026-05-02",
+            "hora": "00:50:34",
+            "tds": 6.59,
+            "turbidez": 0.93,
+            "ph": 7.79
+        },
+        {
+            "watercheck_id": "WC014",
+            "fecha": "2026-05-02",
+            "hora": "00:51:34",
+            "tds": 183.01,
+            "turbidez": 6.88,
+            "ph": 6.61
+        },
+        {
+            "watercheck_id": "WC015",
+            "fecha": "2026-05-02",
+            "hora": "00:52:34",
+            "tds": 46.24,
+            "turbidez": 5.93,
+            "ph": 7.4
+        },
+        {
+            "watercheck_id": "WC016",
+            "fecha": "2026-05-02",
+            "hora": "00:53:34",
+            "tds": 97.98,
+            "turbidez": 0.33,
+            "ph": 7.74
+        },
+        {
+            "watercheck_id": "WC017",
+            "fecha": "2026-05-02",
+            "hora": "00:54:34",
+            "tds": 256.28,
+            "turbidez": 0.38,
+            "ph": 7.07
+        },
+        {
+            "watercheck_id": "WC018",
+            "fecha": "2026-05-02",
+            "hora": "00:55:34",
+            "tds": 1043.08,
+            "turbidez": 0.64,
+            "ph": 8.27
+        },
+        {
+            "watercheck_id": "WC019",
+            "fecha": "2026-05-02",
+            "hora": "00:56:34",
+            "tds": 10.08,
+            "turbidez": 40.74,
+            "ph": 7.97
+        },
+        {
+            "watercheck_id": "WC020",
+            "fecha": "2026-05-02",
+            "hora": "00:57:34",
+            "tds": 231.52,
+            "turbidez": 1.77,
+            "ph": 7.2
+        },
+        {
+            "watercheck_id": "WC001",
+            "fecha": "2026-05-02",
+            "hora": "00:58:34",
+            "tds": 639.93,
+            "turbidez": 5.77,
+            "ph": 8.29
+        },
+        {
+            "watercheck_id": "WC002",
+            "fecha": "2026-05-02",
+            "hora": "00:59:34",
+            "tds": 84.02,
+            "turbidez": 9.16,
+            "ph": 7.55
+        },
+        {
+            "watercheck_id": "WC003",
+            "fecha": "2026-05-02",
+            "hora": "01:00:34",
+            "tds": 2010.32,
+            "turbidez": 4.58,
+            "ph": 6.81
+        },
+        {
+            "watercheck_id": "WC004",
+            "fecha": "2026-05-02",
+            "hora": "01:01:34",
+            "tds": 852.88,
+            "turbidez": 4.33,
+            "ph": 7.12
+        },
+        {
+            "watercheck_id": "WC005",
+            "fecha": "2026-05-02",
+            "hora": "01:02:34",
+            "tds": 579.84,
+            "turbidez": 4.54,
+            "ph": 6.81
+        },
+        {
+            "watercheck_id": "WC006",
+            "fecha": "2026-05-02",
+            "hora": "01:03:34",
+            "tds": 361.1,
+            "turbidez": 0.89,
+            "ph": 7.22
+        },
+        {
+            "watercheck_id": "WC007",
+            "fecha": "2026-05-02",
+            "hora": "01:04:34",
+            "tds": 514.1,
+            "turbidez": 0.63,
+            "ph": 7.0
+        },
+        {
+            "watercheck_id": "WC008",
+            "fecha": "2026-05-02",
+            "hora": "01:05:34",
+            "tds": 52.37,
+            "turbidez": 1.07,
+            "ph": 7.11
+        },
+        {
+            "watercheck_id": "WC009",
+            "fecha": "2026-05-02",
+            "hora": "01:06:34",
+            "tds": 141.19,
+            "turbidez": 3.06,
+            "ph": 6.81
+        },
+        {
+            "watercheck_id": "WC010",
+            "fecha": "2026-05-02",
+            "hora": "01:07:34",
+            "tds": 159.76,
+            "turbidez": 1.74,
+            "ph": 7.18
+        },
+        {
+            "watercheck_id": "WC011",
+            "fecha": "2026-05-02",
+            "hora": "01:08:34",
+            "tds": 742.46,
+            "turbidez": 0.15,
+            "ph": 6.87
+        },
+        {
+            "watercheck_id": "WC012",
+            "fecha": "2026-05-02",
+            "hora": "01:09:34",
+            "tds": 1517.87,
+            "turbidez": 30.42,
+            "ph": 6.85
+        },
+        {
+            "watercheck_id": "WC013",
+            "fecha": "2026-05-02",
+            "hora": "01:10:34",
+            "tds": 1191.76,
+            "turbidez": 5.5,
+            "ph": 7.08
+        },
+        {
+            "watercheck_id": "WC014",
+            "fecha": "2026-05-02",
+            "hora": "01:11:34",
+            "tds": 1077.52,
+            "turbidez": 0.07,
+            "ph": 6.9
+        },
+        {
+            "watercheck_id": "WC015",
+            "fecha": "2026-05-02",
+            "hora": "01:12:34",
+            "tds": 216.35,
+            "turbidez": 0.85,
+            "ph": 7.03
+        },
+        {
+            "watercheck_id": "WC016",
+            "fecha": "2026-05-02",
+            "hora": "01:13:34",
+            "tds": 584.41,
+            "turbidez": 14.34,
+            "ph": 7.53
+        },
+        {
+            "watercheck_id": "WC017",
+            "fecha": "2026-05-02",
+            "hora": "01:14:34",
+            "tds": 494.89,
+            "turbidez": 0.07,
+            "ph": 7.98
+        },
+        {
+            "watercheck_id": "WC018",
+            "fecha": "2026-05-02",
+            "hora": "01:15:34",
+            "tds": 875.76,
+            "turbidez": 32.14,
+            "ph": 7.29
+        },
+        {
+            "watercheck_id": "WC019",
+            "fecha": "2026-05-02",
+            "hora": "01:16:34",
+            "tds": 500.29,
+            "turbidez": 3.22,
+            "ph": 7.43
+        },
+        {
+            "watercheck_id": "WC020",
+            "fecha": "2026-05-02",
+            "hora": "01:17:34",
+            "tds": 277.38,
+            "turbidez": 0.71,
+            "ph": 7.81
+        },
+        {
+            "watercheck_id": "WC001",
+            "fecha": "2026-05-02",
+            "hora": "01:18:34",
+            "tds": 442.14,
+            "turbidez": 4.46,
+            "ph": 7.41
+        },
+        {
+            "watercheck_id": "WC002",
+            "fecha": "2026-05-02",
+            "hora": "01:19:34",
+            "tds": 408.5,
+            "turbidez": 0.77,
+            "ph": 7.93
+        },
+        {
+            "watercheck_id": "WC003",
+            "fecha": "2026-05-02",
+            "hora": "01:20:34",
+            "tds": 96.28,
+            "turbidez": 0.26,
+            "ph": 7.29
+        },
+        {
+            "watercheck_id": "WC004",
+            "fecha": "2026-05-02",
+            "hora": "01:21:34",
+            "tds": 1056.66,
+            "turbidez": 1.92,
+            "ph": 7.34
+        },
+        {
+            "watercheck_id": "WC005",
+            "fecha": "2026-05-02",
+            "hora": "01:22:34",
+            "tds": 383.21,
+            "turbidez": 3.88,
+            "ph": 7.55
+        },
+        {
+            "watercheck_id": "WC006",
+            "fecha": "2026-05-02",
+            "hora": "01:23:34",
+            "tds": 1647.18,
+            "turbidez": 7.83,
+            "ph": 6.86
+        },
+        {
+            "watercheck_id": "WC007",
+            "fecha": "2026-05-02",
+            "hora": "01:24:34",
+            "tds": 862.73,
+            "turbidez": 8.57,
+            "ph": 7.53
+        },
+        {
+            "watercheck_id": "WC008",
+            "fecha": "2026-05-02",
+            "hora": "01:25:34",
+            "tds": 202.81,
+            "turbidez": 0.65,
+            "ph": 7.75
+        },
+        {
+            "watercheck_id": "WC009",
+            "fecha": "2026-05-02",
+            "hora": "01:26:34",
+            "tds": 280.37,
+            "turbidez": 0.8,
+            "ph": 7.96
+        },
+        {
+            "watercheck_id": "WC010",
+            "fecha": "2026-05-02",
+            "hora": "01:27:34",
+            "tds": 2343.19,
+            "turbidez": 43.86,
+            "ph": 7.54
+        },
+        {
+            "watercheck_id": "WC011",
+            "fecha": "2026-05-02",
+            "hora": "01:28:34",
+            "tds": 1803.38,
+            "turbidez": 43.61,
+            "ph": 6.61
+        },
+        {
+            "watercheck_id": "WC012",
+            "fecha": "2026-05-02",
+            "hora": "01:29:34",
+            "tds": 862.09,
+            "turbidez": 6.91,
+            "ph": 6.94
+        },
+        {
+            "watercheck_id": "WC013",
+            "fecha": "2026-05-02",
+            "hora": "01:30:34",
+            "tds": 576.44,
+            "turbidez": 36.16,
+            "ph": 7.03
+        },
+        {
+            "watercheck_id": "WC014",
+            "fecha": "2026-05-02",
+            "hora": "01:31:34",
+            "tds": 657.61,
+            "turbidez": 12.76,
+            "ph": 8.21
+        },
+        {
+            "watercheck_id": "WC015",
+            "fecha": "2026-05-02",
+            "hora": "01:32:34",
+            "tds": 1583.13,
+            "turbidez": 10.24,
+            "ph": 6.72
+        },
+        {
+            "watercheck_id": "WC016",
+            "fecha": "2026-05-02",
+            "hora": "01:33:34",
+            "tds": 168.15,
+            "turbidez": 1.98,
+            "ph": 7.76
+        },
+        {
+            "watercheck_id": "WC017",
+            "fecha": "2026-05-02",
+            "hora": "01:34:34",
+            "tds": 786.55,
+            "turbidez": 2.8,
+            "ph": 7.62
+        },
+        {
+            "watercheck_id": "WC018",
+            "fecha": "2026-05-02",
+            "hora": "01:35:34",
+            "tds": 548.97,
+            "turbidez": 3.67,
+            "ph": 7.31
+        },
+        {
+            "watercheck_id": "WC019",
+            "fecha": "2026-05-02",
+            "hora": "01:36:34",
+            "tds": 680.46,
+            "turbidez": 6.86,
+            "ph": 7.22
+        },
+        {
+            "watercheck_id": "WC020",
+            "fecha": "2026-05-02",
+            "hora": "01:37:34",
+            "tds": 936.48,
+            "turbidez": 19.82,
+            "ph": 7.43
+        },
+        {
+            "watercheck_id": "WC001",
+            "fecha": "2026-05-02",
+            "hora": "01:38:34",
+            "tds": 860.91,
+            "turbidez": 11.89,
+            "ph": 7.73
+        },
+        {
+            "watercheck_id": "WC002",
+            "fecha": "2026-05-02",
+            "hora": "01:39:34",
+            "tds": 238.16,
+            "turbidez": 5.98,
+            "ph": 7.35
+        },
+        {
+            "watercheck_id": "WC003",
+            "fecha": "2026-05-02",
+            "hora": "01:40:34",
+            "tds": 253.55,
+            "turbidez": 0.66,
+            "ph": 7.14
+        },
+        {
+            "watercheck_id": "WC004",
+            "fecha": "2026-05-02",
+            "hora": "01:41:34",
+            "tds": 986.82,
+            "turbidez": 23.66,
+            "ph": 7.95
+        },
+        {
+            "watercheck_id": "WC005",
+            "fecha": "2026-05-02",
+            "hora": "01:42:34",
+            "tds": 1459.89,
+            "turbidez": 9.15,
+            "ph": 8.05
+        },
+        {
+            "watercheck_id": "WC006",
+            "fecha": "2026-05-02",
+            "hora": "01:43:34",
+            "tds": 166.17,
+            "turbidez": 0.79,
+            "ph": 7.26
+        },
+        {
+            "watercheck_id": "WC007",
+            "fecha": "2026-05-02",
+            "hora": "01:44:34",
+            "tds": 529.39,
+            "turbidez": 11.81,
+            "ph": 7.5
+        },
+        {
+            "watercheck_id": "WC008",
+            "fecha": "2026-05-02",
+            "hora": "01:45:34",
+            "tds": 520.49,
+            "turbidez": 9.38,
+            "ph": 7.1
+        },
+        {
+            "watercheck_id": "WC009",
+            "fecha": "2026-05-02",
+            "hora": "01:46:34",
+            "tds": 1857.89,
+            "turbidez": 13.75,
+            "ph": 8.23
+        },
+        {
+            "watercheck_id": "WC010",
+            "fecha": "2026-05-02",
+            "hora": "01:47:34",
+            "tds": 167.38,
+            "turbidez": 2.25,
+            "ph": 7.53
+        },
+        {
+            "watercheck_id": "WC011",
+            "fecha": "2026-05-02",
+            "hora": "01:48:34",
+            "tds": 197.93,
+            "turbidez": 0.78,
+            "ph": 7.89
+        },
+        {
+            "watercheck_id": "WC012",
+            "fecha": "2026-05-02",
+            "hora": "01:49:34",
+            "tds": 1245.2,
+            "turbidez": 3.87,
+            "ph": 7.46
+        },
+        {
+            "watercheck_id": "WC013",
+            "fecha": "2026-05-02",
+            "hora": "01:50:34",
+            "tds": 742.25,
+            "turbidez": 6.79,
+            "ph": 8.07
+        },
+        {
+            "watercheck_id": "WC014",
+            "fecha": "2026-05-02",
+            "hora": "01:51:34",
+            "tds": 1590.18,
+            "turbidez": 0.91,
+            "ph": 7.56
+        },
+        {
+            "watercheck_id": "WC015",
+            "fecha": "2026-05-02",
+            "hora": "01:52:34",
+            "tds": 212.7,
+            "turbidez": 1.87,
+            "ph": 7.33
+        },
+        {
+            "watercheck_id": "WC016",
+            "fecha": "2026-05-02",
+            "hora": "01:53:34",
+            "tds": 205.74,
+            "turbidez": 0.98,
+            "ph": 7.65
+        },
+        {
+            "watercheck_id": "WC017",
+            "fecha": "2026-05-02",
+            "hora": "01:54:34",
+            "tds": 294.57,
+            "turbidez": 0.56,
+            "ph": 8.24
+        },
+        {
+            "watercheck_id": "WC018",
+            "fecha": "2026-05-02",
+            "hora": "01:55:34",
+            "tds": 278.51,
+            "turbidez": 15.09,
+            "ph": 7.2
+        },
+        {
+            "watercheck_id": "WC019",
+            "fecha": "2026-05-02",
+            "hora": "01:56:34",
+            "tds": 492.72,
+            "turbidez": 0.83,
+            "ph": 7.56
+        },
+        {
+            "watercheck_id": "WC020",
+            "fecha": "2026-05-02",
+            "hora": "01:57:34",
+            "tds": 791.4,
+            "turbidez": 9.21,
+            "ph": 6.94
+        },
+        {
+            "watercheck_id": "WC001",
+            "fecha": "2026-05-02",
+            "hora": "01:58:34",
+            "tds": 159.64,
+            "turbidez": 9.75,
+            "ph": 8.0
+        },
+        {
+            "watercheck_id": "WC002",
+            "fecha": "2026-05-02",
+            "hora": "01:59:34",
+            "tds": 645.59,
+            "turbidez": 8.01,
+            "ph": 8.0
+        },
+        {
+            "watercheck_id": "WC003",
+            "fecha": "2026-05-02",
+            "hora": "02:00:34",
+            "tds": 214.99,
+            "turbidez": 0.14,
+            "ph": 7.37
+        },
+        {
+            "watercheck_id": "WC004",
+            "fecha": "2026-05-02",
+            "hora": "02:01:34",
+            "tds": 366.0,
+            "turbidez": 0.55,
+            "ph": 7.2
+        },
+        {
+            "watercheck_id": "WC005",
+            "fecha": "2026-05-02",
+            "hora": "02:02:34",
+            "tds": 505.58,
+            "turbidez": 0.26,
+            "ph": 7.37
+        },
+        {
+            "watercheck_id": "WC006",
+            "fecha": "2026-05-02",
+            "hora": "02:03:34",
+            "tds": 842.72,
+            "turbidez": 5.16,
+            "ph": 6.84
+        },
+        {
+            "watercheck_id": "WC007",
+            "fecha": "2026-05-02",
+            "hora": "02:04:34",
+            "tds": 447.97,
+            "turbidez": 2.36,
+            "ph": 7.73
+        },
+        {
+            "watercheck_id": "WC008",
+            "fecha": "2026-05-02",
+            "hora": "02:05:34",
+            "tds": 217.1,
+            "turbidez": 0.04,
+            "ph": 7.63
+        },
+        {
+            "watercheck_id": "WC009",
+            "fecha": "2026-05-02",
+            "hora": "02:06:34",
+            "tds": 335.59,
+            "turbidez": 0.81,
+            "ph": 7.34
+        },
+        {
+            "watercheck_id": "WC010",
+            "fecha": "2026-05-02",
+            "hora": "02:07:34",
+            "tds": 94.45,
+            "turbidez": 0.32,
+            "ph": 7.78
+        },
+        {
+            "watercheck_id": "WC011",
+            "fecha": "2026-05-02",
+            "hora": "02:08:34",
+            "tds": 1528.71,
+            "turbidez": 5.04,
+            "ph": 7.23
+        },
+        {
+            "watercheck_id": "WC012",
+            "fecha": "2026-05-02",
+            "hora": "02:09:34",
+            "tds": 246.78,
+            "turbidez": 0.73,
+            "ph": 6.95
+        },
+        {
+            "watercheck_id": "WC013",
+            "fecha": "2026-05-02",
+            "hora": "02:10:34",
+            "tds": 1101.31,
+            "turbidez": 0.1,
+            "ph": 6.93
+        },
+        {
+            "watercheck_id": "WC014",
+            "fecha": "2026-05-02",
+            "hora": "02:11:34",
+            "tds": 1185.01,
+            "turbidez": 46.47,
+            "ph": 7.31
+        },
+        {
+            "watercheck_id": "WC015",
+            "fecha": "2026-05-02",
+            "hora": "02:12:34",
+            "tds": 218.09,
+            "turbidez": 8.47,
+            "ph": 7.02
+        },
+        {
+            "watercheck_id": "WC016",
+            "fecha": "2026-05-02",
+            "hora": "02:13:34",
+            "tds": 406.14,
+            "turbidez": 2.51,
+            "ph": 7.23
+        },
+        {
+            "watercheck_id": "WC017",
+            "fecha": "2026-05-02",
+            "hora": "02:14:34",
+            "tds": 239.54,
+            "turbidez": 6.15,
+            "ph": 7.58
+        },
+        {
+            "watercheck_id": "WC018",
+            "fecha": "2026-05-02",
+            "hora": "02:15:34",
+            "tds": 338.93,
+            "turbidez": 0.37,
+            "ph": 6.81
+        },
+        {
+            "watercheck_id": "WC019",
+            "fecha": "2026-05-02",
+            "hora": "02:16:34",
+            "tds": 776.51,
+            "turbidez": 0.26,
+            "ph": 6.8
+        },
+        {
+            "watercheck_id": "WC020",
+            "fecha": "2026-05-02",
+            "hora": "02:17:34",
+            "tds": 687.74,
+            "turbidez": 8.63,
+            "ph": 7.58
+        },
+        {
+            "watercheck_id": "WC001",
+            "fecha": "2026-05-02",
+            "hora": "02:18:34",
+            "tds": 367.04,
+            "turbidez": 15.28,
+            "ph": 8.18
+        },
+        {
+            "watercheck_id": "WC002",
+            "fecha": "2026-05-02",
+            "hora": "02:19:34",
+            "tds": 194.4,
+            "turbidez": 6.81,
+            "ph": 7.08
+        },
+        {
+            "watercheck_id": "WC003",
+            "fecha": "2026-05-02",
+            "hora": "02:20:34",
+            "tds": 128.62,
+            "turbidez": 0.25,
+            "ph": 7.43
+        },
+        {
+            "watercheck_id": "WC004",
+            "fecha": "2026-05-02",
+            "hora": "02:21:34",
+            "tds": 234.87,
+            "turbidez": 0.65,
+            "ph": 7.34
+        },
+        {
+            "watercheck_id": "WC005",
+            "fecha": "2026-05-02",
+            "hora": "02:22:34",
+            "tds": 1420.15,
+            "turbidez": 6.54,
+            "ph": 8.0
+        },
+        {
+            "watercheck_id": "WC006",
+            "fecha": "2026-05-02",
+            "hora": "02:23:34",
+            "tds": 489.13,
+            "turbidez": 6.55,
+            "ph": 6.94
+        },
+        {
+            "watercheck_id": "WC007",
+            "fecha": "2026-05-02",
+            "hora": "02:24:34",
+            "tds": 434.49,
+            "turbidez": 1.35,
+            "ph": 7.89
+        },
+        {
+            "watercheck_id": "WC008",
+            "fecha": "2026-05-02",
+            "hora": "02:25:34",
+            "tds": 114.2,
+            "turbidez": 4.48,
+            "ph": 7.09
+        },
+        {
+            "watercheck_id": "WC009",
+            "fecha": "2026-05-02",
+            "hora": "02:26:34",
+            "tds": 209.46,
+            "turbidez": 0.81,
+            "ph": 7.67
+        },
+        {
+            "watercheck_id": "WC010",
+            "fecha": "2026-05-02",
+            "hora": "02:27:34",
+            "tds": 149.89,
+            "turbidez": 0.62,
+            "ph": 7.01
+        },
+        {
+            "watercheck_id": "WC011",
+            "fecha": "2026-05-02",
+            "hora": "02:28:34",
+            "tds": 576.45,
+            "turbidez": 0.12,
+            "ph": 7.6
+        },
+        {
+            "watercheck_id": "WC012",
+            "fecha": "2026-05-02",
+            "hora": "02:29:34",
+            "tds": 973.65,
+            "turbidez": 4.14,
+            "ph": 7.48
+        },
+        {
+            "watercheck_id": "WC013",
+            "fecha": "2026-05-02",
+            "hora": "02:30:34",
+            "tds": 121.42,
+            "turbidez": 17.34,
+            "ph": 7.55
+        },
+        {
+            "watercheck_id": "WC014",
+            "fecha": "2026-05-02",
+            "hora": "02:31:34",
+            "tds": 84.54,
+            "turbidez": 3.28,
+            "ph": 7.38
+        },
+        {
+            "watercheck_id": "WC015",
+            "fecha": "2026-05-02",
+            "hora": "02:32:34",
+            "tds": 248.92,
+            "turbidez": 0.34,
+            "ph": 8.4
+        },
+        {
+            "watercheck_id": "WC016",
+            "fecha": "2026-05-02",
+            "hora": "02:33:34",
+            "tds": 1166.18,
+            "turbidez": 9.31,
+            "ph": 7.87
+        },
+        {
+            "watercheck_id": "WC017",
+            "fecha": "2026-05-02",
+            "hora": "02:34:34",
+            "tds": 275.65,
+            "turbidez": 23.63,
+            "ph": 7.26
+        },
+        {
+            "watercheck_id": "WC018",
+            "fecha": "2026-05-02",
+            "hora": "02:35:34",
+            "tds": 2382.65,
+            "turbidez": 20.18,
+            "ph": 7.4
+        },
+        {
+            "watercheck_id": "WC019",
+            "fecha": "2026-05-02",
+            "hora": "02:36:34",
+            "tds": 576.87,
+            "turbidez": 3.47,
+            "ph": 6.74
+        },
+        {
+            "watercheck_id": "WC020",
+            "fecha": "2026-05-02",
+            "hora": "02:37:34",
+            "tds": 100.33,
+            "turbidez": 2.75,
+            "ph": 7.15
+        },
+        {
+            "watercheck_id": "WC001",
+            "fecha": "2026-05-02",
+            "hora": "02:38:34",
+            "tds": 480.39,
+            "turbidez": 14.54,
+            "ph": 7.1
+        },
+        {
+            "watercheck_id": "WC002",
+            "fecha": "2026-05-02",
+            "hora": "02:39:34",
+            "tds": 420.91,
+            "turbidez": 0.58,
+            "ph": 8.02
+        },
+        {
+            "watercheck_id": "WC003",
+            "fecha": "2026-05-02",
+            "hora": "02:40:34",
+            "tds": 14.04,
+            "turbidez": 0.38,
+            "ph": 7.16
+        },
+        {
+            "watercheck_id": "WC004",
+            "fecha": "2026-05-02",
+            "hora": "02:41:34",
+            "tds": 273.9,
+            "turbidez": 0.75,
+            "ph": 7.32
+        },
+        {
+            "watercheck_id": "WC005",
+            "fecha": "2026-05-02",
+            "hora": "02:42:34",
+            "tds": 744.53,
+            "turbidez": 7.7,
+            "ph": 7.85
+        },
+        {
+            "watercheck_id": "WC006",
+            "fecha": "2026-05-02",
+            "hora": "02:43:34",
+            "tds": 279.98,
+            "turbidez": 49.06,
+            "ph": 7.06
+        },
+        {
+            "watercheck_id": "WC007",
+            "fecha": "2026-05-02",
+            "hora": "02:44:34",
+            "tds": 309.69,
+            "turbidez": 40.0,
+            "ph": 7.03
+        },
+        {
+            "watercheck_id": "WC008",
+            "fecha": "2026-05-02",
+            "hora": "02:45:34",
+            "tds": 208.97,
+            "turbidez": 9.3,
+            "ph": 7.2
+        },
+        {
+            "watercheck_id": "WC009",
+            "fecha": "2026-05-02",
+            "hora": "02:46:34",
+            "tds": 59.48,
+            "turbidez": 1.37,
+            "ph": 7.18
+        },
+        {
+            "watercheck_id": "WC010",
+            "fecha": "2026-05-02",
+            "hora": "02:47:34",
+            "tds": 1579.55,
+            "turbidez": 0.17,
+            "ph": 7.11
+        },
+        {
+            "watercheck_id": "WC011",
+            "fecha": "2026-05-02",
+            "hora": "02:48:34",
+            "tds": 345.79,
+            "turbidez": 2.74,
+            "ph": 7.44
+        },
+        {
+            "watercheck_id": "WC012",
+            "fecha": "2026-05-02",
+            "hora": "02:49:34",
+            "tds": 123.43,
+            "turbidez": 0.32,
+            "ph": 8.05
+        },
+        {
+            "watercheck_id": "WC013",
+            "fecha": "2026-05-02",
+            "hora": "02:50:34",
+            "tds": 305.42,
+            "turbidez": 2.51,
+            "ph": 7.73
+        },
+        {
+            "watercheck_id": "WC014",
+            "fecha": "2026-05-02",
+            "hora": "02:51:34",
+            "tds": 231.39,
+            "turbidez": 0.96,
+            "ph": 7.36
+        },
+        {
+            "watercheck_id": "WC015",
+            "fecha": "2026-05-02",
+            "hora": "02:52:34",
+            "tds": 228.65,
+            "turbidez": 0.98,
+            "ph": 7.96
+        },
+        {
+            "watercheck_id": "WC016",
+            "fecha": "2026-05-02",
+            "hora": "02:53:34",
+            "tds": 280.67,
+            "turbidez": 1.39,
+            "ph": 7.79
+        },
+        {
+            "watercheck_id": "WC017",
+            "fecha": "2026-05-02",
+            "hora": "02:54:34",
+            "tds": 1194.58,
+            "turbidez": 3.71,
+            "ph": 7.37
+        },
+        {
+            "watercheck_id": "WC018",
+            "fecha": "2026-05-02",
+            "hora": "02:55:34",
+            "tds": 766.51,
+            "turbidez": 4.17,
+            "ph": 7.76
+        },
+        {
+            "watercheck_id": "WC019",
+            "fecha": "2026-05-02",
+            "hora": "02:56:34",
+            "tds": 295.63,
+            "turbidez": 4.85,
+            "ph": 8.0
+        },
+        {
+            "watercheck_id": "WC020",
+            "fecha": "2026-05-02",
+            "hora": "02:57:34",
+            "tds": 1806.51,
+            "turbidez": 8.23,
+            "ph": 7.58
         }
     ]
 }

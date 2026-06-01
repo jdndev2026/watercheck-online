@@ -2,12 +2,14 @@ from pydantic import BaseModel
 from typing  import List
 
 class EstandarTDSResponse(BaseModel):
-    id        : int
-    estandar  : str
-    mayor_que : float
-    menor_que : float
-    potable   : int
-    color     : str
+    id           : int
+    estandar     : str
+    tds_min      : float
+    tds_max      : float
+    turbidez_min : float
+    turbidez_max : float
+    potable      : int
+    color        : str
     model_config = {
         "from_attributes": True
     }

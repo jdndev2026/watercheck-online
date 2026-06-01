@@ -4,7 +4,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 from db.database import SessionLocal
-from models.schemas import EstandaresTDS, Watercheck, Mediciones
+from models.schemas import Estandares, Watercheck, Mediciones
 from services.watercheck_service import get_estandar_id
 
 load_dotenv()
@@ -18,7 +18,7 @@ async def startup_estandars():
         standards_path_env = os.getenv("STANDARDS_JSON_PATH")
         
         # Validamos si existen registros dentro de la tabla
-        estandares_existentes = db.query(EstandaresTDS).first()
+        estandares_existentes = db.query(Estandares).first()
 
         # Si no hay registros los insertamos
         if not estandares_existentes:            
@@ -32,7 +32,7 @@ async def startup_estandars():
                     standards_json = json.load(myfile)
                         
                 # Cargamos la data usando lista por comprension
-                db.add_all([ EstandaresTDS(**row) for row in standards_json ])
+                db.add_all([ Estandares(**row) for row in standards_json ])
 
                 # Hacemos commit ya que esta data es independiente del resto del proceso y debe existir siempre
                 db.commit()
@@ -76,7 +76,7 @@ async def startup_data():
                 # Insertamos cada registro
                 for row in json_mediciones:
 
-                    estandar_id = get_estandar_id( db, row["tds"] )
+                    estandar_id = get_estandar_id( db, row["tds"], row["turbidez"] )
 
                     medicion = Mediciones(
                         watercheck_id = row["watercheck_id"],

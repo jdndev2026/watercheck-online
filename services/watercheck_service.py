@@ -1,11 +1,11 @@
 from fastapi import HTTPException
-from sqlalchemy import and_
+from sqlalchemy import and_, or_
 from sqlalchemy.orm import Session
-from models.schemas import Watercheck, EstandaresTDS
+from models.schemas import Watercheck, Estandares
 from services.email_service import send_watercheck_email
 
 def process_water_quality(db: Session, watercheck: Watercheck):
-    estandar = db.query(EstandaresTDS).filter(EstandaresTDS.id == watercheck.estandar_id).first()
+    estandar = db.query(Estandares).filter(Estandares.id == watercheck.estandar_id).first()
 
     if not estandar:
         return
@@ -15,17 +15,27 @@ def process_water_quality(db: Session, watercheck: Watercheck):
         watercheck.correo_enviado_hoy = 1
         
         
-def get_estandar_id( db: Session, nivel_tds: float ):
+def get_estandar_id( db: Session, nivel_tds: float, nivel_turbidez: float ):
     
-    estandar = db.query(EstandaresTDS).filter( and_(
-        EstandaresTDS.mayor_que <= nivel_tds,
-        nivel_tds < EstandaresTDS.menor_que
-    )).first()
+    estandars_obtenidos = db.query(Estandares).filter(
+        or_(
+            and_(
+                Estandares.tds_min <= nivel_tds,
+                nivel_tds < Estandares.tds_max
+            ),
+            and_(
+                Estandares.turbidez_min <= nivel_turbidez,
+                nivel_turbidez < Estandares.turbidez_max
+            )
+        )
+    ).all()
     
-    if not estandar:
+    if not estandars_obtenidos:
         raise HTTPException(
             status_code=400,
-            detail="El nivel TDS no corresponde a ningún estándar válido"
+            detail="Las mediciones no corresponden a ningún estándar válido"
         )
+        
+    estandar_mayor = max(estandars_obtenidos, key=lambda estandar: estandar.id)
     
-    return estandar.id
+    return estandar_mayor.id

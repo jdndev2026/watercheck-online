@@ -5,7 +5,7 @@ from sqlalchemy.orm import Session, aliased
 from datetime import datetime
 
 from db.database import SessionLocal
-from models.schemas import Watercheck, Mediciones, EstandaresTDS
+from models.schemas import Watercheck, Mediciones, Estandares
 from models.request_models import AddCheckRequest
 from models.response_models import EstandarTDSResponse, DataDashboardMainResponse, DataMedicionesByID, DataTableMediciones
 from services.watercheck_service import process_water_quality, get_estandar_id
@@ -28,7 +28,7 @@ router = APIRouter()
 
 @router.get("/standards-tds", response_model=List[EstandarTDSResponse])
 async def get_standards_tds(db: DB_DEPENDENCY):
-    standards = db.query(EstandaresTDS).all()
+    standards = db.query(Estandares).all()
     return standards
 
 
@@ -50,7 +50,7 @@ async def upsert_mediciones( request: AddCheckRequest, db: DB_DEPENDENCY ):
     if existing_mediciones: raise HTTPException( status_code=status.HTTP_409_CONFLICT, detail="Esta medicion ya existe")
     
     # obtenemos la informacion de los estandares de calidad
-    estandar_id = get_estandar_id( db, request.tds )
+    estandar_id = get_estandar_id( db, request.tds, request.turbidez )
 
     # insertamos el resgistro en la tabla mediciones
     medicion = Mediciones(
@@ -108,14 +108,14 @@ async def get_data_dashboard_main( db: DB_DEPENDENCY ):
             Watercheck.estandar_id       .label("estandar_id"),
             UltimaMedicion.fecha         .label("ultima_fecha"),
             UltimaMedicion.hora          .label("ultima_hora"),
-            EstandaresTDS.estandar       .label("potabilidad"),
-            EstandaresTDS.color          .label("color"),
-            EstandaresTDS.potable        .label("potable"),
+            Estandares.estandar       .label("potabilidad"),
+            Estandares.color          .label("color"),
+            Estandares.potable        .label("potable"),
             func.count(Mediciones.id)    .label("total_mediciones"),
             Watercheck.correo_usuario    .label("correo_usuario"),
             Watercheck.id_ultima_medicion.label("id_ultima_medicion")
         )
-        .join(EstandaresTDS,   Watercheck.estandar_id        == EstandaresTDS.id)
+        .join(Estandares,   Watercheck.estandar_id        == Estandares.id)
         .join(UltimaMedicion,  Watercheck.id_ultima_medicion == UltimaMedicion.id)
         .join(Mediciones,      Watercheck.id                 == Mediciones.watercheck_id)
         .group_by(Watercheck.id)
@@ -141,10 +141,10 @@ async def get_data_mediciones( db: DB_DEPENDENCY, watercheck_id: str ):
             Mediciones.tds.label("tds"),
             Mediciones.turbidez.label("turbidez"),
             Mediciones.ph.label("ph"),
-            EstandaresTDS.color.label("color"),
-            EstandaresTDS.estandar.label("potabilidad")
+            Estandares.color.label("color"),
+            Estandares.estandar.label("potabilidad")
         )
-        .join(EstandaresTDS, Mediciones.estandar_id == EstandaresTDS.id)
+        .join(Estandares, Mediciones.estandar_id == Estandares.id)
         .filter(Mediciones.watercheck_id == watercheck_id)
         .order_by(Mediciones.fecha.desc(), Mediciones.hora.desc())
         .all()

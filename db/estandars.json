@@ -1,36 +1,46 @@
 [
     {
         "estandar":"Excelente",
-        "mayor_que":0,
-        "menor_que":300,
+        "tds_min":0,
+        "tds_max":300,
+        "turbidez_min" : 0,
+        "turbidez_max" : 1,
         "potable":1,
         "color":"#009fff"
     },
     {
         "estandar":"Buena",
-        "mayor_que":300,
-        "menor_que":600,
+        "tds_min":300,
+        "tds_max":600,
+        "turbidez_min" : 1,
+        "turbidez_max" : 5,
         "potable":1,
         "color":"#22c55e"
     },
     {
         "estandar":"Regular",
-        "mayor_que":600,
-        "menor_que":900,
+        "tds_min":600,
+        "tds_max":900,
+        "turbidez_min" : 5,
+        "turbidez_max" : 10,
         "potable":0,
         "color":"#facc15"
     },
     {
         "estandar":"Pobre",
-        "mayor_que":900,
-        "menor_que":1200,
+        "tds_min":900,
+        "tds_max":1200,
+        "turbidez_min" : 10,
+        "turbidez_max" : 20,
         "potable":0,
         "color":"#f97316"
     },
     {
         "estandar":"Inaceptable",
-        "mayor_que":1200,
-        "menor_que":9999,
+        "tds_min":1200,
+        "tds_max":9999,
+        "turbidez_min" : 20,
+        "turbidez_max" : 9999,
         "potable":0,
         "color":"#ef4444"
     }

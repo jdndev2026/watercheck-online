@@ -7,7 +7,7 @@ from jinja2 import Environment, FileSystemLoader
 from sqlalchemy.orm import Session
 from datetime import datetime
 
-from models.schemas import Watercheck, Mediciones, EstandaresTDS
+from models.schemas import Watercheck, Mediciones, Estandares
 
 
 load_dotenv()
@@ -32,11 +32,11 @@ def _get_email_data(db: Session, watercheck_id: str, medicion_id: int) -> dict:
             Mediciones.tds      .label("tds"),
             Mediciones.turbidez .label("turbidez"),
             Mediciones.ph       .label("ph"),
-            EstandaresTDS.estandar .label("potabilidad"),
-            EstandaresTDS.color    .label("color"),
-            EstandaresTDS.potable  .label("potable"),
+            Estandares.estandar .label("potabilidad"),
+            Estandares.color    .label("color"),
+            Estandares.potable  .label("potable"),
         )
-        .join(EstandaresTDS, Mediciones.estandar_id == EstandaresTDS.id)
+        .join(Estandares, Mediciones.estandar_id == Estandares.id)
         .filter(Mediciones.id == medicion_id)
         .first()
     )

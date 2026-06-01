@@ -38,14 +38,14 @@ export async function buildMainTable(puntos) {
 	});
 }
 
-function getFirstAndLastStandard( standardsData ){
+function getFirstAndLastStandard( standardsData, parameter ){
 
 	const firstStandard = standardsData.reduce((min, item) => {
-		return item.mayor_que < min.mayor_que ? item : min;
+		return item[`${parameter}_min`] < min[`${parameter}_min`] ? item : min;
 	});
 
 	const lastStandard = standardsData.reduce((min, item) => {
-		return item.menor_que > min.menor_que ? item : min;
+		return item[`${parameter}_max`] > min[`${parameter}_max`] ? item : min;
 	});
 
 	const filteredStandards = standardsData.filter(item => {
@@ -57,35 +57,39 @@ function getFirstAndLastStandard( standardsData ){
 
 export async function buildStandsrdsTable() {
 
-	const standardsHtml = document.getElementById('standards-table');
-
 	const standardsData = await getStandardsData();
 
-	const {firstStandard, lastStandard, filteredStandards} = getFirstAndLastStandard( standardsData );
+	[ "tds", "turbidez" ].forEach( parameter => {
 
-	// renderizamos el primer standar
-	standardsHtml.innerHTML += `
-		<div class="std-seg" style="background:${firstStandard.color}">
-			${firstStandard.estandar}<span>(&lt;${firstStandard.menor_que})</span>
-		</div>
-	`;
+		const standardsHtml = document.getElementById(`standards-${parameter}-table`);
 
-	// renderizamos los demas standards
-	filteredStandards.forEach( standard => {
+		const {firstStandard, lastStandard, filteredStandards} = getFirstAndLastStandard( standardsData, parameter );
+
+		// renderizamos el primer standar
 		standardsHtml.innerHTML += `
-			<div class="std-seg" style="background:${standard.color}">
-				${standard.estandar}<span>(${standard.mayor_que}–${standard.menor_que})</span>
+			<div class="std-seg" style="background:${firstStandard.color}">
+				${firstStandard.estandar}<span>(&lt;${firstStandard[`${parameter}_max`]})</span>
 			</div>
 		`;
-	});
+
+		// renderizamos los demas standards
+		filteredStandards.forEach( standard => {
+			standardsHtml.innerHTML += `
+				<div class="std-seg" style="background:${standard.color}">
+					${standard.estandar}<span>(${standard[`${parameter}_min`]}–${standard[`${parameter}_max`]})</span>
+				</div>
+			`;
+		});
 
 
-	// renderizamos el ultimo standar
-	standardsHtml.innerHTML += `
-		<div class="std-seg" style="background:${lastStandard.color}">
-			${lastStandard.estandar}<span>(&gt;${lastStandard.mayor_que})</span>
-		</div>
-	`;
+		// renderizamos el ultimo standar
+		standardsHtml.innerHTML += `
+			<div class="std-seg" style="background:${lastStandard.color}">
+				${lastStandard.estandar}<span>(&gt;${lastStandard[`${parameter}_min`]})</span>
+			</div>
+		`;
+	})
+
 }
 
 export async function buildDetailTable(puntoId) {

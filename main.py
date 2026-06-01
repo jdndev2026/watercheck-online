@@ -3,7 +3,7 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
 from contextlib import asynccontextmanager
 from db.database import engine, Base
-from models.schemas import Watercheck, Mediciones, EstandaresTDS
+from models.schemas import Watercheck, Mediciones, Estandares
 from routers import endpoints
 from routers.startup import startup_estandars, startup_data
 

@@ -10,12 +10,12 @@ class Watercheck(Base):
 
     id                  = Column(String(10), primary_key=True)
     id_ultima_medicion  = Column(Integer, ForeignKey("mediciones.id"), nullable=True, default=None)
-    estandar_id         = Column(Integer, ForeignKey("estandaresTDS.id"), nullable=True, default=None)
+    estandar_id         = Column(Integer, ForeignKey("estandares.id"), nullable=True, default=None)
     correo_usuario      = Column(String(200), nullable=False)
     correo_enviado_hoy  = Column(Integer, nullable=False, default=0)
     
     relacion_mediciones = relationship( "Mediciones", back_populates="relacion_watercheck", cascade="all, delete-orphan", foreign_keys="Mediciones.watercheck_id" )
-    relacion_estandar   = relationship( "EstandaresTDS", back_populates="relacion_watercheck" )
+    relacion_estandar   = relationship( "Estandares", back_populates="relacion_watercheck" )
 
 
 class Mediciones(Base):
@@ -29,23 +29,25 @@ class Mediciones(Base):
     tds           = Column(Float, nullable=False)
     turbidez      = Column(Float, nullable=False)
     ph            = Column(Float, nullable=False)
-    estandar_id   = Column(Integer, ForeignKey("estandaresTDS.id"), nullable=False)
+    estandar_id   = Column(Integer, ForeignKey("estandares.id"), nullable=False)
 
     relacion_watercheck = relationship( "Watercheck", back_populates="relacion_mediciones", foreign_keys=[watercheck_id] )
-    relacion_estandar   = relationship( "EstandaresTDS", back_populates="relacion_mediciones" )
+    relacion_estandar   = relationship( "Estandares", back_populates="relacion_mediciones" )
 
     __table_args__ = ( UniqueConstraint("watercheck_id", "fecha", "hora", name="medicion_unica"), )
     
     
-class EstandaresTDS(Base):
-    __tablename__ = "estandaresTDS"
+class Estandares(Base):
+    __tablename__ = "estandares"
     
-    id        = Column(Integer, primary_key=True, autoincrement=True)
-    estandar  = Column(String(15), nullable=False)
-    mayor_que = Column(Float, nullable=False)
-    menor_que = Column(Float, nullable=False)
-    potable   = Column(Integer, nullable=False )
-    color     = Column(String(10),nullable=False)
+    id           = Column(Integer, primary_key=True, autoincrement=True)
+    estandar     = Column(String(15), nullable=False)
+    tds_min      = Column(Float, nullable=False)
+    tds_max      = Column(Float, nullable=False)
+    turbidez_min = Column(Float, nullable=False)
+    turbidez_max = Column(Float, nullable=False)
+    potable      = Column(Integer, nullable=False )
+    color        = Column(String(10),nullable=False)
     
     relacion_watercheck = relationship("Watercheck", back_populates="relacion_estandar")
     relacion_mediciones = relationship("Mediciones", back_populates="relacion_estandar")

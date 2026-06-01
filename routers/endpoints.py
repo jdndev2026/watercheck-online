@@ -187,7 +187,15 @@ async def send_email_endpoint(watercheck_id: str, medicion_id: int, db: DB_DEPEN
     try:
         send_watercheck_email(db, watercheck_id, medicion_id)
         return {"message": "Correo enviado con éxito"}
-    except ValueError as e:
-        raise HTTPException(status_code=404, detail=str(e))
+    # except ValueError as e:
+    #     raise HTTPException(status_code=404, detail=str(e))
+    # except Exception as e:
+    #     raise HTTPException(status_code=500, detail=f"Error al enviar correo: {str(e)}")
     except Exception as e:
-        raise HTTPException(status_code=500, detail=f"Error al enviar correo: {str(e)}")
+        import traceback
+        traceback.print_exc()
+
+        raise HTTPException(
+            status_code=500,
+            detail=str(e)
+        )

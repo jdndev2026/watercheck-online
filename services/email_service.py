@@ -79,6 +79,12 @@ def build_email_html(data: dict) -> str:
 
 
 def send_email(html: str, asunto: str, destinatario: str):
+    
+    print("SMTP_HOST:", SMTP_HOST)
+    print("SMTP_PORT:", SMTP_PORT)
+    print("SMTP_USER:", SMTP_USER)
+    print("DESTINATARIO:", destinatario)
+    
     """Envía el correo por SMTP."""
     msg            = MIMEMultipart("alternative")
     msg["Subject"] = asunto

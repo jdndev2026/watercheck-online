@@ -105,8 +105,12 @@ def send_email(html: str, asunto: str, destinatario: str):
         
     ###################################
 
-    with smtplib.SMTP(SMTP_HOST, SMTP_PORT) as server:
-        server.starttls()
+    # with smtplib.SMTP(SMTP_HOST, SMTP_PORT) as server:
+    #     server.starttls()
+    #     server.login(SMTP_USER, SMTP_PASSWORD)
+    #     server.sendmail(SMTP_USER, destinatario, msg.as_string())
+    
+    with smtplib.SMTP_SSL(SMTP_HOST, SMTP_PORT, timeout=15) as server:
         server.login(SMTP_USER, SMTP_PASSWORD)
         server.sendmail(SMTP_USER, destinatario, msg.as_string())
 

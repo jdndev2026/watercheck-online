@@ -91,6 +91,19 @@ def send_email(html: str, asunto: str, destinatario: str):
     msg["From"]    = SMTP_USER
     msg["To"]      = destinatario
     msg.attach(MIMEText(html, "html"))
+    
+    ###################################
+    
+    import socket
+
+    try:
+        ip = socket.gethostbyname(SMTP_HOST)
+        print("SMTP_HOST:", SMTP_HOST)
+        print("SMTP_IP:", ip)
+    except Exception as e:
+        print("DNS ERROR:", str(e))
+        
+    ###################################
 
     with smtplib.SMTP(SMTP_HOST, SMTP_PORT) as server:
         server.starttls()

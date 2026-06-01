@@ -106,11 +106,12 @@ export async function buildDetailTable(puntoId) {
 		<td>${m.hora}</td>
 		<td>${m.tds}</td>
 		<td>${m.turbidez}</td>
-		<td>${m.ph}</td>
+		
 		<td><span class="badge" style="color:${m.color};"><strong>${m.potabilidad}</strong></span></td>
 		<td>
 			<button class="btn btn-mail-active" watercheck-id="${dataMediciones.id}" medicion-id="${m.id_medicion}" data-mail-enabled="true">Enviar correo</button>
 		</td>
 		</tr>`;
 	});
+	// <td>${m.ph}</td>
 }

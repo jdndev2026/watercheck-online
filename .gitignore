@@ -19,4 +19,5 @@ env/
 
 # Others
 services/simulador.py
+services/arduino.py
 # db/seed_data.json
